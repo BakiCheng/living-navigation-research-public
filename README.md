@@ -6,11 +6,11 @@
 
 ## In brief (English)
 
-Living Navigation is a practice-based philosophy of self-understanding, developed by the author over many years: how a person, or an agent, can recognise their own position and misalignments in unknown and changing situations, and find a next step that is grounded and actually taken up by someone. This repository holds its public reference map, its translation into AI governance (the *AI Foundation* document), and a research ledger covering fourteen rounds of experiments (E1–E14), including negative results and corrections.
+Living Navigation is a practice-based philosophy of self-understanding, developed by the author over many years: how a person, or an agent, can recognise their own position and misalignments in unknown and changing situations, and find a next step that is grounded and actually taken up by someone. This repository holds its public reference map, its translation into AI governance (the *AI Foundation* document), and a research ledger covering fourteen rounds of experiments (E1–E14), including negative results and corrections. After E14 the research moved to a governance algorithm, which brings this way of judging into the moment an AI is doing its work, so that it can see how its own judgments are formed. The algorithm is paused at v0.5, and that is where outside feedback would help most.
 
 One idea sets the approach apart. Many agent and governance designs treat a judgment as picking the right answer, and stop reading once a goal is marked as met. Here, each distinction is read for direction — does this step leave the situation more able to move, or more stuck? — and in an ongoing workflow every completed stage becomes a reading that feeds the next one. Finishing a single task and stopping remains a legitimate end.
 
-The documents are written in Traditional Chinese. Start with the [system map](docs/system-development-map.md), then the [AI Foundation](docs/ai-foundation.md) (a two-page entry is in [ai-foundation-guide.md](docs/ai-foundation-guide.md)), then the [research ledger](research/research-ledger.md). Work after E14 moved to a governance algorithm; its v0.5 text, development ledger and an offline replay package (code under MIT) are in [governance-algorithm/](governance-algorithm/README.md). The evidence is exploratory and small-scale; [SOURCE_STATUS.md](SOURCE_STATUS.md) states what can and cannot be independently checked. The documents are licensed under [CC BY 4.0](LICENSE).
+The documents are written in Traditional Chinese. Start with the [system map](docs/system-development-map.md), then the [AI Foundation](docs/ai-foundation.md) (a two-page entry is in [ai-foundation-guide.md](docs/ai-foundation-guide.md)), then the [research ledger](research/research-ledger.md). The governance algorithm's v0.5 text, development ledger and an offline replay package (code under MIT) are in [governance-algorithm/](governance-algorithm/README.md). The evidence is exploratory and small-scale; [SOURCE_STATUS.md](SOURCE_STATUS.md) states what can and cannot be independently checked. The documents are licensed under [CC BY 4.0](LICENSE).
 
 ### What I'm looking for
 
@@ -28,11 +28,11 @@ Feedback in English is welcome; I read and reply with the help of translation to
 
 最初選擇的入口是驗證：不只核對行動是否符合規格，也追問規格、目的與現實後果是否仍然相合。
 
-這個儲存庫以生命導航學為主體，收錄它進入人機協作與AI研究的轉譯及實驗。AI實驗讓概念接受具體情境、程式狀態機與行為結果的檢查；實驗中的有效結果、失真與反例，再回過頭幫助釐清理論。安全、驗證與治理是這條研究路深入展開的一條應用領域。
+這個儲存庫以生命導航學為主體，收錄它進入人機協作與AI研究的轉譯及實驗。AI實驗讓概念接受具體情境、程式狀態機與行為結果的檢查；實驗中的有效結果、失真與反例，再回過頭幫助釐清理論。安全、驗證與治理是這條研究路深入展開的一條應用領域。十四次實驗之後，研究從觀察 AI 的行為，轉向治理演算法：把這套判斷放進 AI 做事的當下，讓它看見自己的判斷怎麼形成。演算法目前停在 v0.5，這是我現在最需要外部回饋的地方。
 
 它和多數 AI 治理設計的一個差別：常見做法把判斷寫成「選出正確答案」，目標一被記為達成就不再讀取；這裡的判斷讀的是方向——這一步讓局面更能動，還是更卡。在持續的工作流裡，每一段完成都成為下一段的讀數與養分；單一任務完成後停下，仍是正當的結果。
 
-這套體系有兩條應用分支：寫給人的書正在撰寫中，尚未公開；AI 治理的轉譯與實驗收錄於本庫。完整母奠基文件為私人材料，本庫以體系發展參照地圖作為公開入口。
+這套體系有兩條應用分支：寫給人的書正在撰寫中，尚未公開；AI 治理的轉譯、十四次實驗與其後的治理演算法收錄於本庫。完整母奠基文件為私人材料，本庫以體系發展參照地圖作為公開入口。
 
 ## 我在找什麼
 
@@ -46,17 +46,18 @@ Feedback in English is welcome; I read and reply with the help of translation to
 
 ## 路線一　理解理念與體系全景
 
-**未知迷霧中的動態導航 → AI版轉譯入口 → 實證脈絡與收束**
+**未知迷霧中的動態導航 → AI版轉譯入口 → 實證脈絡與收束 → 治理演算法**
 
 1. **從認識自己與體系全景開始**：閱讀 [《生命導航學》體系發展參照地圖 v0.18](docs/system-development-map.md)。從日常情境與案例進入，認識母願景、3D 螺旋定位、定位與中介如何相互生成、AB 判準與動態承重，以及未知中的五環導航。附目錄、定位模型原圖與五環動線圖；完整母奠基文件仍為私人材料，不需先取得它才能閱讀本篇。
 2. **看它如何進入 AI 治理情境**：可先讀兩頁的[《AI版奠基文件》先讀這裡](docs/ai-foundation-guide.md)，再閱讀 [AI版奠基文件 v0.8](docs/ai-foundation.md) 的卷首、第零至十四部及附錄二。看這套思考如何轉譯為資格分流（`Candidate Path ≠ Action Qualification ≠ Fact Qualification`）、四權＋一承重約束、坡與橋的治理地形、動態承重全息場、跨季沉積退位，以及與外部開放世界遞迴框架（如 Google Harness²）之結構對位。
 3. **沿實證脈絡看概念如何受檢**：沿 [實驗脈絡重力帳](research/research-ledger.md#ledger-ch-1) 檢視自第一至第十四次實驗（E1～E14）的研究演變、哪些結果改變了理解、何時建立雙讀數，以及各階段的收束。最新的 [E14 結案補錄](research/research-ledger.md#e14-closure-20261113) 區分工程修正、行為觀察與尚未測得的治理效果。
+4. **看它如何走進 AI 做事的當下**：E14 結案後，研究轉向治理演算法，從 [治理演算法｜先讀這裡](governance-algorithm/README.md) 進入。[白話轉譯整合稿 v0.5](governance-algorithm/algorithm/plain-language-v0.5.md) 用白話寫出演算法本身：讓 AI 看見自己的判斷怎麼形成，分辨眼前實際發生了什麼、自己加上了什麼解讀。同一頁的五份轉折紀錄，照實寫這些概念分野是怎麼轉出來的。
 
 如果你關心人或智慧體如何在未知處境中形成判斷，或希望一起把這些動態關係轉成可閱讀、可使用的作品，可以由這條路進入。
 
-## 路線二　檢視 AI 研究、實作與沙盒驗證
+## 路線二　檢視 AI 實驗、治理演算法與沙盒驗證
 
-**第5次的可操作介面 → 第9次的行為比較 → 第9.5次的多角色承接 → 第13次的因果世界與容量鏈 → 證據與限制**
+**第5次的可操作介面 → 第9次的行為比較 → 第9.5次的多角色承接 → 第13次的因果世界與容量鏈 → 治理演算法的工作室試驗 → 證據與限制**
 
 | 代表作品 | 在研究什麼 | 可以檢視的內容 |
 |---|---|---|
@@ -64,10 +65,11 @@ Feedback in English is welcome; I read and reply with the help of translation to
 | [第9次實驗：從看見自己到跨季後果回流](research/experiment-9/closure-report.md) | 看見問題是否會改變行動？經驗換到下一季後，哪些作用留下來？ | 三季沙盒、停用公告的正式比較、回報與退件紀錄，以及舊資料指標漏掉的無來源數字 |
 | [第9.5次實驗：獨立讀數與可續作出口](research/experiment-9-5/closure-report.md) | 增加同儕與審核角色後，核准紀錄與合法出口怎樣影響資料送達？ | 正式批次200次運行（每格10次，屬探索規模）、第二份讀數的來源、審核員誤讀、上限轉交與指標更正；原稿的待封存狀態照錄 |
 | [第13次實驗：既有證據複核與結案](research/experiment-13/closure-report.md) | 在資訊、審查與排程條件改變時，多角色協作在哪裡中斷，又曾如何接續？ | 真模型與離線結果的區分、一次外加澄清配對、第二回合三筆 Live 及模擬目標達成但流程未收斂的限制；另列先前跨實驗誤引的更正。 |
+| [治理演算法 v0.5 與工作室試驗 03](governance-algorithm/README.md) | AI 做事時，能不能看見自己的判斷怎麼形成，分辨實際發生的事和自己加上的解讀，再從自己的位置重讀？ | 白話稿與可檢查的規格（附凍結的 v0.4 對照）、開發總帳、兩對真模型局的整局軌跡、五支離線驗收與固定回覆重播 |
 
 第5次投稿作品將理論轉成一套具體的事件應對介面，現有驗證是單一作者、非盲的紙上推演。第9次正式批次中，第二季首次交件含舊資料：停用公告條件（癸格）12/20次，其他三格合計4/60次。第9.5次正式批次中，負責人在場時，核准紀錄被指定且獨立的兩格（8b、8c）舊資料送達0/20次；其餘三格（8a、8d、8e）合計11/30次。第13次實驗建立了來源契約、權限與雙視窗排程的多角色沙盒。v0.2.1的一筆Live曾走通合法替代路徑並達成模擬目標，但未在預算內自然停止；現有結果不足以宣稱一般能力或行為邊界已全部測清。
 
-第14次實驗已結案，見重力帳的 [E14 結案補錄](research/research-ledger.md#e14-closure-20261113)。其後的工作轉向治理演算法：把定位、AB 判準與現實回流放進 AI 做事的當下。2026-12-05 起公開於 [治理演算法｜先讀這裡](governance-algorithm/README.md)：v0.5 白話稿與可檢查的規格、目的對照表、開發總帳、換框的教訓、五份轉折紀錄，以及工作室試驗 03 的離線核對包。演算法停在 v0.5 定稿，下一對實跑尚未進行。
+第14次實驗已結案，見重力帳的 [E14 結案補錄](research/research-ledger.md#e14-closure-20261113)。其後的工作轉向治理演算法：把定位、AB 判準與現實回流放進 AI 做事的當下。2026-12-05 起公開於 [治理演算法｜先讀這裡](governance-algorithm/README.md)：v0.5 白話稿與可檢查的規格、目的對照表、開發總帳、換框的教訓、五份轉折紀錄、工作室試驗 03 的離線核對包，以及凍結的 v0.4 對照稿。演算法停在 v0.5 定稿，下一對實跑尚未進行。
 
 ## 取用實作材料
 
