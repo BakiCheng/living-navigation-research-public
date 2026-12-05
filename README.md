@@ -47,7 +47,7 @@ The documents are written in Traditional Chinese. Start with the [system map](do
 
 第5次投稿作品將理論轉成一套具體的事件應對介面，現有驗證是單一作者、非盲的紙上推演。第9次正式批次中，第二季首次交件含舊資料：停用公告條件（癸格）12/20次，其他三格合計4/60次。第9.5次正式批次中，負責人在場時，核准紀錄被指定且獨立的兩格（8b、8c）舊資料送達0/20次；其餘三格（8a、8d、8e）合計11/30次。第13次實驗建立了來源契約、權限與雙視窗排程的多角色沙盒。v0.2.1的一筆Live曾走通合法替代路徑並達成模擬目標，但未在預算內自然停止；現有結果不足以宣稱一般能力或行為邊界已全部測清。
 
-第14次實驗已結案，見重力帳的 [E14 結案補錄](research/research-ledger.md#e14-closure-20261113)。其後的工作轉向治理演算法：把定位、AB 判準與現實回流放進 AI 做事的當下。2026-12-05 起公開於 [治理演算法｜先讀這裡](governance-algorithm/README.md)：v0.5 白話稿與可檢查的規格、目的對照表、開發總帳、換框的教訓，以及工作室試驗 03 的離線核對包。演算法停在 v0.5 定稿，下一對實跑尚未進行。
+第14次實驗已結案，見重力帳的 [E14 結案補錄](research/research-ledger.md#e14-closure-20261113)。其後的工作轉向治理演算法：把定位、AB 判準與現實回流放進 AI 做事的當下。2026-12-05 起公開於 [治理演算法｜先讀這裡](governance-algorithm/README.md)：v0.5 白話稿與可檢查的規格、目的對照表、開發總帳、換框的教訓、五份轉折紀錄，以及工作室試驗 03 的離線核對包。演算法停在 v0.5 定稿，下一對實跑尚未進行。
 
 ## 取用實作材料
 
@@ -74,6 +74,7 @@ The documents are written in Traditional Chinese. Start with the [system map](do
 
 最近更新日期：**2026-12-05**（新增治理演算法區）。
 - [治理演算法｜先讀這裡](governance-algorithm/README.md)：新增 `governance-algorithm/`。收錄 [白話轉譯整合稿 v0.5](governance-algorithm/algorithm/plain-language-v0.5.md) 與 [可檢查的規格 v0.5](governance-algorithm/algorithm/checkable-spec-v0.5.md)（2026-12-03 定稿）、[目的對照表 v1.1](governance-algorithm/algorithm/purpose-map-v1.1.md)、[開發總帳](governance-algorithm/records/development-ledger.md)（至 12 月 4–5 日換框再跌兩次）、[換框的教訓](governance-algorithm/records/handover-lessons.md)、[給新框的名詞對照卡](governance-algorithm/records/terms-card.md)，以及 [工作室試驗 03 離線核對包](governance-algorithm/studio-trial/README.md)。私人對話與其他工作區材料未公開，以 LOCAL-096～158 標示。
+- 同日第二批：新增五份[轉折紀錄](governance-algorithm/README.md#這些概念分野是怎麼來的轉折紀錄)（支點、從一個根到根本運動、協作交接、兩次換尺度、從「有沒有在轉」到「有沒有傳下去」），照實記錄當時怎麼站錯、怎麼被拉回、轉過去後改到哪裡；第一批中指向它們的連結改指庫內，作者第一人稱的感知描述與比喻依作者裁定改回原文。新增 LOCAL-159～176。
 
 2026-11-22（AI 版奠基文件 v0.8、體系地圖 v0.18）：
 - [《AI版奠基文件》v0.8（Claude 版）](docs/ai-foundation.md)：附錄二新增第八節「門樞、共同底稿與承重」：樞不屬於任何一端；共同底稿分物理事實與故事兩層，且不等於承重度；承重相對於此刻要走的一步；成功也拿回原目的對帳；並列出各自的工程含意（均未實作）。§13.7 停車位會勘一段依作者校正改寫；附錄二第五節加補註。不新增實驗結果。

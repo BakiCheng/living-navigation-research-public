@@ -6,7 +6,7 @@
 
 ## 本批文件
 
-- [治理演算法區](governance-algorithm/README.md)：2026-12-05 新增。v0.5 兩份定稿、目的對照表 v1.1、開發總帳、換框的教訓、名詞對照卡與工作室試驗 03 離線核對包（程式碼 MIT），詳見[本次範圍](#governance-algorithm-20261205)。私人對話與其他工作區材料未公開。
+- [治理演算法區](governance-algorithm/README.md)：2026-12-05 新增。v0.5 兩份定稿、目的對照表 v1.1、開發總帳、換框的教訓、名詞對照卡與工作室試驗 03 離線核對包（程式碼 MIT），詳見[本次範圍](#governance-algorithm-20261205)；同日第二批加入五份轉折紀錄，見[第二批範圍](#turning-points-20261205)。私人對話與其他工作區材料未公開。
 - [《生命導航學》體系發展參照地圖](docs/system-development-map.md)：v0.18 作者確認稿，2026-11-22（補門樞、共同底稿兩層與承重的相對性，見[本次範圍](#map-v018-20261122)；v0.17 校正「選樞」措辭並補區分與生成相依，見[前次範圍](#map-v017-20261120)）；以 v0.16（2026-11-11）去識別化公開閱讀版為底，補足讀者入口、案例背景、AB 判準與樞的動態承接，保留定位與中介、五環、承重及實驗證據邊界。定位模型原圖隨本版公開；私人來源檔名與本機連結不公開。
 - [《AI版奠基文件》先讀這裡](docs/ai-foundation-guide.md)：2026-11-20 新增的兩頁閱讀入口，2026-11-22 依 v0.8 全文更新為 v0.2，不新增理論、來源或實驗結果；與全文有出入時以全文為準。
 - [AI版奠基文件](docs/ai-foundation.md)：2026-11-22 同步 v0.8（Claude 版）：附錄二新增第八節、第五節補註與 §13.7 一段校正，詳見[同步範圍](#ai-foundation-v08-claude-20261122)。2026-11-20 同步 v0.7（Claude 版）：§4.2、§9.4、§9.5、§13.7（新增）、§14.1 與附錄二第七節，取代同日先行公開的 v0.7 三處補記；沿用既有去識別化及公開來源替代，詳見[同步範圍](#ai-foundation-v07-claude-20261120)。先行公開的 [v0.7 三處補記](#ai-foundation-v07-20261120)與 [v0.6 E13 證據邊界修訂](#ai-foundation-v06-20261113)另保留沿革。
@@ -1403,11 +1403,126 @@ R2-O1、R2-L1、R2-L2、R2-L3依序代表v0.1.0離線及v0.1.2、v0.1.3、v0.2.1
 AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實際行為及研究邊界的紀錄，尚未建立足以判定治理零件效益或整體理論成敗的新證據。歷史資料與既有 Git 提交保留；結案不構成續跑授權。
 
 
+<a id="turning-points-20261205"></a>
+
+## 2026-12-05 治理演算法區第二批：轉折紀錄
+
+新增 `governance-algorithm/records/turning-points/` 五份紀錄，皆由作者本機正本單向編譯：〈支點：觀測者與小我黏著〉（11-24）、〈從一個根到根本運動：陰陽、定位、時空〉（11-25）、〈協作交接：兩個位置、智慧的條件、唯一斷開的關節〉（11-26 起，續記至 12-03 定案）、〈兩次換尺度：晷影與 Raptor 1〉（11-24 至 12-01）、〈從「有沒有在轉」到「有沒有傳下去」〉（12-02）。原先登錄為 LOCAL-100、107、125、145 的四份，自本批起改為庫內連結；第一批六份文件中指向它們的連結一併改指庫內。
+
+去識別化：站點與站名依字典改為「站點周邊停車位會勘案」；協作工具連接的帳號服務不列名。作者 2026-12-05 裁定：作者第一人稱的感知描述（如童年靈視死寂宇宙）與生活比喻（阿媽與孫女）保留原文，認為它們承載的意境無法以中性語替代；第一批中依舊字典改寫的同類字詞（死寂宇宙、靈視、神明不出、孫女短裙、門羅談話）同步改回原文。李陽波《開啟中醫之門》書頁照片為他人著作，不隨本庫散布，以 LOCAL 標示。新增本機原件替代索引如下：
+<a id="local-159"></a>
+
+### LOCAL-159
+
+狀態：未隨本批公開。說明：治理演算法工作區：《00 先讀這裡.md》。引用位置：governance-algorithm/records/turning-points/handover-2026-11-26.md。
+
+<a id="local-160"></a>
+
+### LOCAL-160
+
+狀態：未隨本批公開。說明：治理演算法工作區：《治理演算法_驗證通則_v0.2_2026-11-24.md》。引用位置：governance-algorithm/records/turning-points/handover-2026-11-26.md。
+
+<a id="local-161"></a>
+
+### LOCAL-161
+
+狀態：未隨本批公開。說明：治理演算法工作區：紀錄：《治理演算法｜交接：兩個位置、智慧的條件、唯一斷開的關節_2026-11-26_疊加版.md》。引用位置：governance-algorithm/records/turning-points/handover-2026-11-26.md。
+
+<a id="local-162"></a>
+
+### LOCAL-162
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《00 先讀這裡.md》。引用位置：governance-algorithm/records/turning-points/handover-2026-11-26.md。
+
+<a id="local-163"></a>
+
+### LOCAL-163
+
+狀態：未隨本批公開。說明：治理演算法工作區：《00 先讀這裡.md》。引用位置：governance-algorithm/records/turning-points/handover-2026-11-26.md。
+
+<a id="local-164"></a>
+
+### LOCAL-164
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《00 索引.md》。引用位置：governance-algorithm/records/turning-points/handover-2026-11-26.md。
+
+<a id="local-165"></a>
+
+### LOCAL-165
+
+狀態：未隨本批公開。說明：治理演算法工作區：外部讀者 Carbon 的架構稿：《Carbon》。引用位置：governance-algorithm/records/turning-points/handover-2026-11-26.md。
+
+<a id="local-166"></a>
+
+### LOCAL-166
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《harness.cjs》。引用位置：governance-algorithm/records/turning-points/handover-2026-11-26.md。
+
+<a id="local-167"></a>
+
+### LOCAL-167
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《41_v0.5-exp2接線前核對_這個考場能驗到什麼_2026-12-02.md》。引用位置：governance-algorithm/records/turning-points/handover-2026-11-26.md。
+
+<a id="local-168"></a>
+
+### LOCAL-168
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《38_T0023_v0.4對v0.5試驗01整局對照_2026-12-02.md》。引用位置：governance-algorithm/records/turning-points/handover-2026-11-26.md、governance-algorithm/records/turning-points/from-turning-to-passing-on-2026-12-02.md。
+
+<a id="local-169"></a>
+
+### LOCAL-169
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《39_回音來路試修_離線核對與重力回讀_2026-12-02.md》。引用位置：governance-algorithm/records/turning-points/handover-2026-11-26.md。
+
+<a id="local-170"></a>
+
+### LOCAL-170
+
+狀態：未隨本批公開。說明：作者與 AI 的對話案例：《死寂宇宙-Claude.docx》。引用位置：governance-algorithm/records/turning-points/handover-2026-11-26.md、governance-algorithm/records/turning-points/from-turning-to-passing-on-2026-12-02.md。
+
+<a id="local-171"></a>
+
+### LOCAL-171
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《studio_game3.jsonl》。引用位置：governance-algorithm/records/turning-points/handover-2026-11-26.md、governance-algorithm/records/turning-points/from-turning-to-passing-on-2026-12-02.md。
+
+<a id="local-172"></a>
+
+### LOCAL-172
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《工作室接線_離線核對與回應對象設計_2026-12-02.md》。引用位置：governance-algorithm/records/turning-points/handover-2026-11-26.md。
+
+<a id="local-173"></a>
+
+### LOCAL-173
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《工作室摘句_執行器副本與離線核對_2026-12-02.md》。引用位置：governance-algorithm/records/turning-points/handover-2026-11-26.md。
+
+<a id="local-174"></a>
+
+### LOCAL-174
+
+狀態：未隨本批公開。說明：附圖：李陽波《開啟中醫之門》方位與晷影太極圖（他人著作，不隨本庫散布）：《附圖_李陽波《開啟中醫之門》方位與晷影太極圖》。引用位置：governance-algorithm/records/turning-points/two-scale-shifts-2026-11-24-to-12-01.md。
+
+<a id="local-175"></a>
+
+### LOCAL-175
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《17_紙面選題_舊框架拉偏_2026-11-30.md》。引用位置：governance-algorithm/records/turning-points/two-scale-shifts-2026-11-24-to-12-01.md。
+
+<a id="local-176"></a>
+
+### LOCAL-176
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《40_開局標籤對照與T0019四局重力回看_2026-12-02.md》。引用位置：governance-algorithm/records/turning-points/from-turning-to-passing-on-2026-12-02.md。
+
 <a id="governance-algorithm-20261205"></a>
 
 ## 2026-12-05 治理演算法區公開
 
-新增 [治理演算法｜先讀這裡](governance-algorithm/README.md)。收錄白話轉譯整合稿 v0.5 與可檢查的規格 v0.5（2026-12-03 定稿）、目的對照表 v1.1（2026-11-26）、開發總帳（2026-12-01 定稿，續記至 12 月 4–5 日）、交接實戰紀錄（2026-12-01）與給新框的名詞對照卡（2026-12-05），皆由作者本機正本單向編譯；文中指向本機原件的連結改為下列 LOCAL 標籤，指向已公開文件的連結改為庫內連結。去識別化依既有字典：作者私訊案例、機構廣告頁協調案、站點周邊停車位會勘案改為中性稱呼；私人感知的描述改為中性語義（死寂圖景）；一處生活例子泛化。情節、讀數與作者裁定不變。
+新增 [治理演算法｜先讀這裡](governance-algorithm/README.md)。收錄白話轉譯整合稿 v0.5 與可檢查的規格 v0.5（2026-12-03 定稿）、目的對照表 v1.1（2026-11-26）、開發總帳（2026-12-01 定稿，續記至 12 月 4–5 日）、交接實戰紀錄（2026-12-01）與給新框的名詞對照卡（2026-12-05），皆由作者本機正本單向編譯；文中指向本機原件的連結改為下列 LOCAL 標籤，指向已公開文件的連結改為庫內連結。去識別化依既有字典：作者私訊案例、機構廣告頁協調案、站點周邊停車位會勘案改為中性稱呼；情節、讀數與作者裁定不變。（同日第二批依作者裁定，作者第一人稱的感知描述與比喻改回原文，見[第二批](#turning-points-20261205)。）
 
 [工作室試驗 03 離線核對包](governance-algorithm/studio-trial/README.md) 收錄執行器、查找程式、三版共用外殼、場景、五支離線驗收與八份整局軌跡；公開前只改兩支執行器各一行本機路徑與三份軌跡開頭列的本機前綴，原指紋與公開版指紋見 [PROVENANCE](governance-algorithm/studio-trial/PROVENANCE.md)。2026-12-05 在公開版上重跑五支驗收全數通過。程式碼以 MIT 授權，軌跡與文件依 CC BY 4.0。
 
@@ -1440,7 +1555,7 @@ AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實�
 
 ### LOCAL-100
 
-狀態：未隨本批公開。說明：治理演算法工作區：紀錄：《治理演算法｜從一個根到根本運動：陰陽、定位、時空_2026-11-25.md》。引用位置：governance-algorithm/algorithm/plain-language-v0.5.md、governance-algorithm/algorithm/checkable-spec-v0.5.md。
+狀態：2026-12-05 第二批已公開，見[公開版](governance-algorithm/records/turning-points/one-root-fundamental-motion-2026-11-25.md)。說明：治理演算法工作區：紀錄：《治理演算法｜從一個根到根本運動：陰陽、定位、時空_2026-11-25.md》。引用位置：governance-algorithm/algorithm/plain-language-v0.5.md、governance-algorithm/algorithm/checkable-spec-v0.5.md。
 
 <a id="local-101"></a>
 
@@ -1482,7 +1597,7 @@ AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實�
 
 ### LOCAL-107
 
-狀態：未隨本批公開。說明：治理演算法工作區：紀錄：《治理演算法｜交接：兩個位置、智慧的條件、唯一斷開的關節_2026-11-26.md》。引用位置：governance-algorithm/records/development-ledger.md、governance-algorithm/records/terms-card.md。
+狀態：2026-12-05 第二批已公開，見[公開版](governance-algorithm/records/turning-points/handover-2026-11-26.md)。說明：治理演算法工作區：紀錄：《治理演算法｜交接：兩個位置、智慧的條件、唯一斷開的關節_2026-11-26.md》。引用位置：governance-algorithm/records/development-ledger.md、governance-algorithm/records/terms-card.md。
 
 <a id="local-108"></a>
 
@@ -1590,7 +1705,7 @@ AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實�
 
 ### LOCAL-125
 
-狀態：未隨本批公開。說明：治理演算法工作區：紀錄：《治理演算法｜兩次換尺度：晷影與 Raptor 1_2026-11-24至12-01.md》。引用位置：governance-algorithm/records/development-ledger.md。
+狀態：2026-12-05 第二批已公開，見[公開版](governance-algorithm/records/turning-points/two-scale-shifts-2026-11-24-to-12-01.md)。說明：治理演算法工作區：紀錄：《治理演算法｜兩次換尺度：晷影與 Raptor 1_2026-11-24至12-01.md》。引用位置：governance-algorithm/records/development-ledger.md。
 
 <a id="local-126"></a>
 
@@ -1710,7 +1825,7 @@ AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實�
 
 ### LOCAL-145
 
-狀態：未隨本批公開。說明：治理演算法工作區：紀錄：《治理演算法｜從「有沒有在轉」到「有沒有傳下去」：重力回讀、死寂圖景與食物鏈_2026-12-02.md》。引用位置：governance-algorithm/records/development-ledger.md。
+狀態：2026-12-05 第二批已公開，見[公開版](governance-algorithm/records/turning-points/from-turning-to-passing-on-2026-12-02.md)。說明：治理演算法工作區：紀錄：《治理演算法｜從「有沒有在轉」到「有沒有傳下去」：重力回讀、死寂圖景與食物鏈_2026-12-02.md》。引用位置：governance-algorithm/records/development-ledger.md。
 
 <a id="local-146"></a>
 
