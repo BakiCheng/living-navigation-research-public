@@ -12,6 +12,16 @@ One idea sets the approach apart. Many agent and governance designs treat a judg
 
 The documents are written in Traditional Chinese. Start with the [system map](docs/system-development-map.md), then the [AI Foundation](docs/ai-foundation.md) (a two-page entry is in [ai-foundation-guide.md](docs/ai-foundation-guide.md)), then the [research ledger](research/research-ledger.md). Work after E14 moved to a governance algorithm; its v0.5 text, development ledger and an offline replay package (code under MIT) are in [governance-algorithm/](governance-algorithm/README.md). The evidence is exploratory and small-scale; [SOURCE_STATUS.md](SOURCE_STATUS.md) states what can and cannot be independently checked. The documents are licensed under [CC BY 4.0](LICENSE).
 
+### What I'm looking for
+
+I do this work alone, without an engineering or academic background, and I have reached a point that AI collaborators alone cannot carry me past. The governance algorithm is paused at v0.5. Its next live run has not happened yet, and handing the work to a fresh AI collaborator has twice stalled at the same point. I would especially welcome:
+
+- **Engineers who build agent harnesses.** Run or read the [offline replay package](governance-algorithm/studio-trial/README.md), and tell me where the design breaks, or whether it holds up as a harness at all.
+- **Readers willing to check a spec.** Compare the [checkable spec v0.5](governance-algorithm/algorithm/checkable-spec-v0.5.md) with the [plain-language text](governance-algorithm/algorithm/plain-language-v0.5.md), and point out gaps, contradictions, or claims the evidence does not support. The frozen [v0.4](governance-algorithm/algorithm/archive/README.md) is also public: two AI collaborators who took over the work judged v0.5 to be over-patched and v0.4 cleaner; I have not ruled on this, and an outside reading would help.
+- **Researchers in AI safety, governance, or agent evaluation.** Discuss the ideas, compare them with existing work, or suggest a better way to test them.
+
+Feedback in English is welcome; I read and reply with the help of translation tools. Please open an [issue](https://github.com/BakiCheng/living-navigation-research-public/issues), or find me on X: [@ChengBaki52745](https://x.com/ChengBaki52745).
+
 當原來可行的方法失效，我們如何重新看清自己、他人與環境的位置，找到有依據、有人承接的下一步？
 
 生命導航學是我長期投入的研究與創作。它從長期生活經驗與持續自我檢驗出發，關心人在未知與變動中如何辨認位置與錯位、跨過心智幻象、恢復自主與創造，讓生命力朝向生機流轉。這份工作逐步形成理論文件，也透過與AI協作，把原本難以言說的第一人稱動態導航過程，轉成可以閱讀、討論、形式化與沙盒檢驗的活體材料。
@@ -23,6 +33,16 @@ The documents are written in Traditional Chinese. Start with the [system map](do
 它和多數 AI 治理設計的一個差別：常見做法把判斷寫成「選出正確答案」，目標一被記為達成就不再讀取；這裡的判斷讀的是方向——這一步讓局面更能動，還是更卡。在持續的工作流裡，每一段完成都成為下一段的讀數與養分；單一任務完成後停下，仍是正當的結果。
 
 這套體系有兩條應用分支：寫給人的書正在撰寫中，尚未公開；AI 治理的轉譯與實驗收錄於本庫。完整母奠基文件為私人材料，本庫以體系發展參照地圖作為公開入口。
+
+## 我在找什麼
+
+這份工作是我一個人做的，我沒有工程或學術背景，現在走到了光靠 AI 協作者過不去的地方。治理演算法停在 v0.5，下一次實跑還沒做；把工作交給新的 AI 協作者，已經兩次卡在同一處。我特別希望遇到：
+
+- **做 agent 外殼（harness）的工程師**：跑一跑或讀一讀[工作室試驗 03 離線核對包](governance-algorithm/studio-trial/README.md)，告訴我設計在哪裡會壞，或它到底撐不撐得起一個外殼。
+- **願意核對規格的讀者**：對照[可檢查的規格 v0.5](governance-algorithm/algorithm/checkable-spec-v0.5.md)與[白話稿](governance-algorithm/algorithm/plain-language-v0.5.md)，指出漏洞、矛盾，或證據撐不起的說法。凍結的 [v0.4](governance-algorithm/algorithm/archive/README.md) 也已公開：兩個接手的 AI 協作者認為 v0.5 局部補洞太多、v0.4 反而乾淨，我還沒有裁定，很需要外部的讀法。
+- **AI 安全、治理或 agent 評測的研究者**：一起討論這些想法，和既有研究比較，或建議更好的檢驗方法。
+
+歡迎在本庫開 [issue](https://github.com/BakiCheng/living-navigation-research-public/issues) 留言，或到 X 找我：[@ChengBaki52745](https://x.com/ChengBaki52745)。
 
 ## 路線一　理解理念與體系全景
 

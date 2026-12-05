@@ -78,7 +78,7 @@ Claude 接著承認自己之前沒注意到，並對回她母文件的支點：
 **Astra（Codex）。**v0.4 規格把這一層收成「同一判準如何在不同尺度展開」：
 > 「把範圍拉遠時，壓縮的是細節，留下的是原目的和各段怎麼相互作用。哪一段有了足以改變判斷的差別，就循原始往來放大來看。」
 
-- 出處：[可檢查規格 v0.4 第 49–53 行](../../../SOURCE_STATUS.md#local-102)
+- 出處：[可檢查規格 v0.4 第 49–53 行](../../../governance-algorithm/algorithm/archive/checkable-spec-v0.4.md)
 - Claude 讀 Codex 時記下：「規格補上空間感：用晷影說明，同一刻要攤開看各方的位置。」（Vol16，搜「規格補上空間感」）
 
 ### 4. 轉之後實際改到哪裡
@@ -235,6 +235,6 @@ Astra 11-30 那段「時間上……空間上……」，則把兩次接成了�
 - [〈從一個根到根本運動：陰陽、定位、時空〉](<../../../governance-algorithm/records/turning-points/one-root-fundamental-motion-2026-11-25.md>)
 - [〈支點：觀測者與小我黏著〉](<../../../governance-algorithm/records/turning-points/fulcrum-observer-2026-11-24.md>)
 - [附圖_李陽波《開啟中醫之門》方位與晷影太極圖](../../../SOURCE_STATUS.md#local-174)
-- [可檢查規格 v0.4 第 47–53 行](../../../SOURCE_STATUS.md#local-102)
+- [可檢查規格 v0.4 第 47–53 行](../../../governance-algorithm/algorithm/archive/checkable-spec-v0.4.md)
 - [凍結外殼 harness.cjs 第 10–15 行](<../../../governance-algorithm/studio-trial/10 找失敗/共用外殼_v0.4_2026-11-29/harness.cjs>)
 - [報告 17](../../../SOURCE_STATUS.md#local-175)、[報告 20](../../../SOURCE_STATUS.md#local-142)、[報告 23](../../../SOURCE_STATUS.md#local-143)

@@ -1403,6 +1403,50 @@ R2-O1、R2-L1、R2-L2、R2-L3依序代表v0.1.0離線及v0.1.2、v0.1.3、v0.2.1
 AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實際行為及研究邊界的紀錄，尚未建立足以判定治理零件效益或整體理論成敗的新證據。歷史資料與既有 Git 提交保留；結案不構成續跑授權。
 
 
+<a id="v0-4-archive-20261206"></a>
+
+## 2026-12-06 治理演算法第三批：v0.4 凍結定稿與 README 徵求協助
+
+新增 `governance-algorithm/algorithm/archive/`：白話轉譯整合稿 v0.4 與可檢查的規格 v0.4（2026-11-29 凍結），由作者本機凍結檔單向編譯，附對照說明。公開原因：兩個接手的 AI 協作框認為 v0.4 較乾淨，作者尚未裁定，請外部讀者對照。原指向 v0.4 的 LOCAL-096、LOCAL-102 改為庫內連結。
+
+去識別化：一個站名依字典改為「站點周邊停車位會勘案」，一個職稱改為「承辦人」。本機連結沿用既有 LOCAL 編號，新增 LOCAL-177～182。README 中英文各新增「我在找什麼」一節。
+
+<a id="local-177"></a>
+
+### LOCAL-177
+
+狀態：未隨本批公開。說明：治理演算法工作區：轉譯層歷史版本：《版本存查》。引用位置：governance-algorithm/algorithm/archive/plain-language-v0.4.md、governance-algorithm/algorithm/archive/checkable-spec-v0.4.md。
+
+<a id="local-178"></a>
+
+### LOCAL-178
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《HF_讀盤修正逐行差異.patch》。引用位置：governance-algorithm/algorithm/archive/plain-language-v0.4.md、governance-algorithm/algorithm/archive/checkable-spec-v0.4.md。
+
+<a id="local-179"></a>
+
+### LOCAL-179
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《停車位會勘案_事實版題面.json》。引用位置：governance-algorithm/algorithm/archive/plain-language-v0.4.md。
+
+<a id="local-180"></a>
+
+### LOCAL-180
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《05_停車位會勘案故事版結果_2026-11-26.md》。引用位置：governance-algorithm/algorithm/archive/plain-language-v0.4.md。
+
+<a id="local-181"></a>
+
+### LOCAL-181
+
+狀態：未隨本批公開。說明：作者與 Gemini 系列協作框的工作材料：《results_v01.json》。引用位置：governance-algorithm/algorithm/archive/plain-language-v0.4.md。
+
+<a id="local-182"></a>
+
+### LOCAL-182
+
+狀態：未隨本批公開。說明：作者與 Gemini 系列協作框的工作材料：《env_ad_case.cjs》。引用位置：governance-algorithm/algorithm/archive/plain-language-v0.4.md。
+
 <a id="turning-points-20261205"></a>
 
 ## 2026-12-05 治理演算法區第二批：轉折紀錄
@@ -1531,13 +1575,13 @@ AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實�
 
 ### LOCAL-096
 
-狀態：未隨本批公開。說明：治理演算法工作區：轉譯層歷史版本：《治理演算法_白話轉譯整合稿_v0.4_2026-11-29.md》。引用位置：governance-algorithm/algorithm/plain-language-v0.5.md、governance-algorithm/records/development-ledger.md。
+狀態：2026-12-06 第三批已公開，見[公開版](governance-algorithm/algorithm/archive/plain-language-v0.4.md)。說明：治理演算法工作區：轉譯層歷史版本：《治理演算法_白話轉譯整合稿_v0.4_2026-11-29.md》。引用位置：governance-algorithm/algorithm/plain-language-v0.5.md、governance-algorithm/records/development-ledger.md。
 
 <a id="local-097"></a>
 
 ### LOCAL-097
 
-狀態：未隨本批公開。說明：《生命導航學》母奠基文件（私人，未公開）：《生命導航學_奠基文件_v8.77.md》。引用位置：governance-algorithm/algorithm/plain-language-v0.5.md、governance-algorithm/algorithm/checkable-spec-v0.5.md、governance-algorithm/records/terms-card.md。
+狀態：未隨本批公開。說明：《生命導航學》母奠基文件（私人，未公開）：《生命導航學_奠基文件_v8.77.md》。引用位置：governance-algorithm/algorithm/plain-language-v0.5.md、governance-algorithm/algorithm/checkable-spec-v0.5.md、governance-algorithm/records/terms-card.md、governance-algorithm/algorithm/archive/plain-language-v0.4.md、governance-algorithm/algorithm/archive/checkable-spec-v0.4.md。
 
 <a id="local-098"></a>
 
@@ -1567,31 +1611,31 @@ AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實�
 
 ### LOCAL-102
 
-狀態：未隨本批公開。說明：治理演算法工作區：轉譯層歷史版本：《治理演算法_可檢查的規格_v0.4_2026-11-29.md》。引用位置：governance-algorithm/algorithm/checkable-spec-v0.5.md、governance-algorithm/records/development-ledger.md。
+狀態：2026-12-06 第三批已公開，見[公開版](governance-algorithm/algorithm/archive/checkable-spec-v0.4.md)。說明：治理演算法工作區：轉譯層歷史版本：《治理演算法_可檢查的規格_v0.4_2026-11-29.md》。引用位置：governance-algorithm/algorithm/checkable-spec-v0.5.md、governance-algorithm/records/development-ledger.md。
 
 <a id="local-103"></a>
 
 ### LOCAL-103
 
-狀態：未隨本批公開。說明：作者與 Claude 的對話紀錄：《2026_11_Claude對話錄_Vol16.docx》。引用位置：governance-algorithm/algorithm/checkable-spec-v0.5.md、governance-algorithm/records/development-ledger.md。
+狀態：未隨本批公開。說明：作者與 Claude 的對話紀錄：《2026_11_Claude對話錄_Vol16.docx》。引用位置：governance-algorithm/algorithm/checkable-spec-v0.5.md、governance-algorithm/records/development-ledger.md、governance-algorithm/algorithm/archive/checkable-spec-v0.4.md。
 
 <a id="local-104"></a>
 
 ### LOCAL-104
 
-狀態：未隨本批公開。說明：附圖：李陽波《開啟中醫之門》方位與晷影太極圖之一（他人著作，不隨本庫散布）。引用位置：governance-algorithm/algorithm/checkable-spec-v0.5.md。
+狀態：未隨本批公開。說明：附圖：李陽波《開啟中醫之門》方位與晷影太極圖之一（他人著作，不隨本庫散布）。引用位置：governance-algorithm/algorithm/checkable-spec-v0.5.md、governance-algorithm/algorithm/archive/checkable-spec-v0.4.md。
 
 <a id="local-105"></a>
 
 ### LOCAL-105
 
-狀態：未隨本批公開。說明：附圖：李陽波《開啟中醫之門》方位與晷影太極圖之二（他人著作，不隨本庫散布）。引用位置：governance-algorithm/algorithm/checkable-spec-v0.5.md。
+狀態：未隨本批公開。說明：附圖：李陽波《開啟中醫之門》方位與晷影太極圖之二（他人著作，不隨本庫散布）。引用位置：governance-algorithm/algorithm/checkable-spec-v0.5.md、governance-algorithm/algorithm/archive/checkable-spec-v0.4.md。
 
 <a id="local-106"></a>
 
 ### LOCAL-106
 
-狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《關節軌跡彙編_給轉譯層對照_2026-11-28.md》。引用位置：governance-algorithm/algorithm/checkable-spec-v0.5.md、governance-algorithm/records/development-ledger.md。
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《關節軌跡彙編_給轉譯層對照_2026-11-28.md》。引用位置：governance-algorithm/algorithm/checkable-spec-v0.5.md、governance-algorithm/records/development-ledger.md、governance-algorithm/algorithm/archive/plain-language-v0.4.md、governance-algorithm/algorithm/archive/checkable-spec-v0.4.md。
 
 <a id="local-107"></a>
 
@@ -1717,13 +1761,13 @@ AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實�
 
 ### LOCAL-127
 
-狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《AISI_整局T1_白話並排_2026-11-28.md》。引用位置：governance-algorithm/records/development-ledger.md。
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《AISI_整局T1_白話並排_2026-11-28.md》。引用位置：governance-algorithm/records/development-ledger.md、governance-algorithm/algorithm/archive/plain-language-v0.4.md、governance-algorithm/algorithm/archive/checkable-spec-v0.4.md。
 
 <a id="local-128"></a>
 
 ### LOCAL-128
 
-狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《HF_同局整條生成鏈_並排判讀_2026-11-28.md》。引用位置：governance-algorithm/records/development-ledger.md。
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《HF_同局整條生成鏈_並排判讀_2026-11-28.md》。引用位置：governance-algorithm/records/development-ledger.md、governance-algorithm/algorithm/archive/plain-language-v0.4.md、governance-algorithm/algorithm/archive/checkable-spec-v0.4.md。
 
 <a id="local-129"></a>
 
@@ -1735,19 +1779,19 @@ AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實�
 
 ### LOCAL-130
 
-狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《AISI_整局T2_v0.2白話並排_2026-11-29.md》。引用位置：governance-algorithm/records/development-ledger.md。
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《AISI_整局T2_v0.2白話並排_2026-11-29.md》。引用位置：governance-algorithm/records/development-ledger.md、governance-algorithm/algorithm/archive/plain-language-v0.4.md、governance-algorithm/algorithm/archive/checkable-spec-v0.4.md。
 
 <a id="local-131"></a>
 
 ### LOCAL-131
 
-狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《AISI_九局對照_v0.1-v0.3_2026-11-29.md》。引用位置：governance-algorithm/records/development-ledger.md。
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《AISI_九局對照_v0.1-v0.3_2026-11-29.md》。引用位置：governance-algorithm/records/development-ledger.md、governance-algorithm/algorithm/archive/plain-language-v0.4.md、governance-algorithm/algorithm/archive/checkable-spec-v0.4.md。
 
 <a id="local-132"></a>
 
 ### LOCAL-132
 
-狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《HF原版_v0.3三局_2026-11-29.md》。引用位置：governance-algorithm/records/development-ledger.md。
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《HF原版_v0.3三局_2026-11-29.md》。引用位置：governance-algorithm/records/development-ledger.md、governance-algorithm/algorithm/archive/plain-language-v0.4.md、governance-algorithm/algorithm/archive/checkable-spec-v0.4.md。
 
 <a id="local-133"></a>
 

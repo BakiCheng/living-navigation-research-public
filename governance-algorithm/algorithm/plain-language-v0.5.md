@@ -1,6 +1,6 @@
 # 《生命導航學》治理演算法｜白話轉譯整合稿
 
-v0.5 · 2026-12-03 · 正式定稿　[凍結的 v0.4 定稿](../../SOURCE_STATUS.md#local-096) · [開發總帳](<../../governance-algorithm/records/development-ledger.md>)
+v0.5 · 2026-12-03 · 正式定稿　[凍結的 v0.4 定稿](../../governance-algorithm/algorithm/archive/plain-language-v0.4.md) · [開發總帳](<../../governance-algorithm/records/development-ledger.md>)
 
 《生命導航學》的母願景是認識完整的自己。人看見心智怎麼參與自己的判斷和選擇，原本用來維持幻象的想像力，就有機會轉向潛能，由自己決定怎麼發揮，讓生命有更多展開的可能。
 

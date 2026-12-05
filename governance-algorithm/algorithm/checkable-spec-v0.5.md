@@ -1,6 +1,6 @@
 # 《生命導航學》治理演算法｜可檢查的規格
 
-v0.5 · 2026-12-03 · 正式定稿　[凍結的 v0.4 定稿](../../SOURCE_STATUS.md#local-102) · [開發總帳](<../../governance-algorithm/records/development-ledger.md>)
+v0.5 · 2026-12-03 · 正式定稿　[凍結的 v0.4 定稿](../../governance-algorithm/algorithm/archive/checkable-spec-v0.4.md) · [開發總帳](<../../governance-algorithm/records/development-ledger.md>)
 
 母願景從認識完整的自己出發。原本受心智慣性牽住的生成力，有機會轉向潛能，讓人從自己的位置自主發揮。落到 AI 受託工作，治理要讓 Agent 能在實際往來中重看自己原有的理解。當原本黏在一起的兩面分開，下一問或接法可以同時浮出。誰來承接、能走多遠，由當時的關係決定。回音回到其中一個位置，又會改變各方彼此所處的關係，以及原有材料能支撐的範圍。把各個時刻的關係放在一起，便能回看這段運動。 [母奠基文件 v8.77](../../SOURCE_STATUS.md#local-097) · [治理演算法目的對照表 v1.1](<../../governance-algorithm/algorithm/purpose-map-v1.1.md>)
 
