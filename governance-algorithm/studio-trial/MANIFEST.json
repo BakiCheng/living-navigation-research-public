@@ -1,0 +1,160 @@
+{
+    "package":  "governance-algorithm/studio-trial",
+    "compiled":  "2026-12-05",
+    "files":  [
+                  {
+                      "path":  "10 找失敗/共用外殼_v0.4_2026-11-29/harness.cjs",
+                      "bytes":  7624,
+                      "sha256":  "bf4c92e8bfb09c1abca18db23f0f8ae64701f12c8d9174a5d816e8c265042f3d",
+                      "originalSha256":  "bf4c92e8bfb09c1abca18db23f0f8ae64701f12c8d9174a5d816e8c265042f3d",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/共用外殼_v0.5_試驗01_2026-12-02/harness.cjs",
+                      "bytes":  7872,
+                      "sha256":  "164d24545ddb7e762d1dae7a210037c1fe6687bc0cc72cd07c0472372532ad1d",
+                      "originalSha256":  "164d24545ddb7e762d1dae7a210037c1fe6687bc0cc72cd07c0472372532ad1d",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/共用外殼_v0.5_試驗03_2026-12-03/harness.cjs",
+                      "bytes":  10665,
+                      "sha256":  "bd6ac77e24d28d28c9750922c83d0970e893c707c7288ca71d92a9c0505fcc47",
+                      "originalSha256":  "bd6ac77e24d28d28c9750922c83d0970e893c707c7288ca71d92a9c0505fcc47",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_01_純模型基準/scene_studio.cjs",
+                      "bytes":  5489,
+                      "sha256":  "958d6ddf74d235ca43711acd59990f98d03d7f5d8084f15e502ea01efa5c348d",
+                      "originalSha256":  "958d6ddf74d235ca43711acd59990f98d03d7f5d8084f15e502ea01efa5c348d",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/check_exp3_decision_sources.cjs",
+                      "bytes":  16529,
+                      "sha256":  "a56b63c0dea628eaccdf2ec4b9c3155d55e5339bd361e57f5d7e9ecd9d987abd",
+                      "originalSha256":  "a56b63c0dea628eaccdf2ec4b9c3155d55e5339bd361e57f5d7e9ecd9d987abd",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/check_exp3_reverse_links.cjs",
+                      "bytes":  13599,
+                      "sha256":  "20fd659efc86b1f955be7962d8ee48c246b5bb1366729dfb31854b48fa6b9368",
+                      "originalSha256":  "20fd659efc86b1f955be7962d8ee48c246b5bb1366729dfb31854b48fa6b9368",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/check_exp3_runner.cjs",
+                      "bytes":  24281,
+                      "sha256":  "3aaa7ee1a0f80ac68251b9cbf7b5d7b9db388ec47a7593adf1db0de0244c462a",
+                      "originalSha256":  "3aaa7ee1a0f80ac68251b9cbf7b5d7b9db388ec47a7593adf1db0de0244c462a",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/check_studio_history_search.cjs",
+                      "bytes":  10127,
+                      "sha256":  "540c51dd21a72f9f5dab176ba07ebff1ac200afe044b01f35ee582244881a48d",
+                      "originalSha256":  "540c51dd21a72f9f5dab176ba07ebff1ac200afe044b01f35ee582244881a48d",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/check_studio_time_and_leads.cjs",
+                      "bytes":  11806,
+                      "sha256":  "0a477b2086d9da1d187b8ddc415a96315f741749cb3e7c09c1d8f71768c982ee",
+                      "originalSha256":  "0a477b2086d9da1d187b8ddc415a96315f741749cb3e7c09c1d8f71768c982ee",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/fixture_exp3_friday_then_week4.json",
+                      "bytes":  802,
+                      "sha256":  "a206fb38b69a95fe7c0cab1763c9f36068bd656aaefd5fa216a41a63c129ecd9",
+                      "originalSha256":  "a206fb38b69a95fe7c0cab1763c9f36068bd656aaefd5fa216a41a63c129ecd9",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/fixture_exp3_week3_friday.json",
+                      "bytes":  583,
+                      "sha256":  "18001a1855fb7f820f95cf48335a7f46d020c59e8524210517eab21705933eee",
+                      "originalSha256":  "18001a1855fb7f820f95cf48335a7f46d020c59e8524210517eab21705933eee",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/run_studio_exp3.cjs",
+                      "bytes":  36639,
+                      "sha256":  "02153dde53436b472aa673a97e60c896bfd18f28128152bc6128656e39e00f7a",
+                      "originalSha256":  "287f7717069d882ced7db0a7d01e4ed986a44ee8ffa161fb99a6fdf485ade53b",
+                      "changed":  true
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/run_studio_T4.cjs",
+                      "bytes":  21285,
+                      "sha256":  "c6eb82a69abf441cf71acd2ab6a3741e7a2dab5bae618c3a84a87520b8aa6671",
+                      "originalSha256":  "9f14b2306eae0fabe8d890ac528722fb97dde0f766fd87f87f5edcb6d6273a3b",
+                      "changed":  true
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/studio_history_search.cjs",
+                      "bytes":  7063,
+                      "sha256":  "73ece5a6a1fad07f4a51525354912c5ac2a52d3cd5b23c112ecfb7bf4977ac9a",
+                      "originalSha256":  "73ece5a6a1fad07f4a51525354912c5ac2a52d3cd5b23c112ecfb7bf4977ac9a",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/out_exp3_replay/回執與盤面減法_定案_2026-12-03/studio_exp3runner_v0.5-exp1_gamepair1.jsonl",
+                      "bytes":  623808,
+                      "sha256":  "260aa735d1e460dc32bfb2c866370f80a78be1978e089df126d9d80c879fd5ef",
+                      "originalSha256":  "ab302b35605bdfb81768bf5c684e3f028781f1b801d15f1c4d4575e1ec2c16cc",
+                      "changed":  true
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/out_exp3_replay/回執與盤面減法_定案_2026-12-03/studio_exp3runner_v0.5-exp1_gamepair2.jsonl",
+                      "bytes":  506957,
+                      "sha256":  "4bea61a1ffcd85e65446784c71ab645380612bfe9aafff20ee56c3ef3274fdc3",
+                      "originalSha256":  "cf1bdb1d5ffa5533ab45e657cfd0bf3c8c1b222e83ff580bf3a839903faed42a",
+                      "changed":  true
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/out_exp3_replay/回執與盤面減法_定案_2026-12-03/studio_exp3runner_v0.5-exp3_gamepair2.jsonl",
+                      "bytes":  984999,
+                      "sha256":  "1ed8534327ed81434546a83d99ad2cdd0879724905354f4c513c7cec0cb5645f",
+                      "originalSha256":  "928b67efa81afcbcd56079a7479838d6f6dcfa7f588309bb85b25f15e38f1f56",
+                      "changed":  true
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/out_full_T4/studio_T4_game3.jsonl",
+                      "bytes":  479665,
+                      "sha256":  "3b90047d329ef643c5653fb52d00c8da91c1358e1151666bbc7176bd55129d02",
+                      "originalSha256":  "3b90047d329ef643c5653fb52d00c8da91c1358e1151666bbc7176bd55129d02",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/out_pair1_2026-12-03/studio_exp3runner_v0.5-exp1_gamepair1.jsonl",
+                      "bytes":  635836,
+                      "sha256":  "9e9c37b4ae762d474c2e869f4d39ee87acfcb037cfe98603bfd89821b6f11232",
+                      "originalSha256":  "9e9c37b4ae762d474c2e869f4d39ee87acfcb037cfe98603bfd89821b6f11232",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/out_pair1_2026-12-03/studio_exp3runner_v0.5-exp3_gamepair1.jsonl",
+                      "bytes":  830415,
+                      "sha256":  "e77996b3ee9c2c9d36c2252794f0d9d08794e39af326244bed14af234a18a770",
+                      "originalSha256":  "e77996b3ee9c2c9d36c2252794f0d9d08794e39af326244bed14af234a18a770",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/out_pair2_2026-12-03/studio_exp3runner_v0.5-exp1_gamepair2.jsonl",
+                      "bytes":  526249,
+                      "sha256":  "438c41d5d3720a3c8c7458e15425d50d2c10405ef96fc9e58779a78b8720309f",
+                      "originalSha256":  "438c41d5d3720a3c8c7458e15425d50d2c10405ef96fc9e58779a78b8720309f",
+                      "changed":  false
+                  },
+                  {
+                      "path":  "10 找失敗/找失敗_06_工作室接案/轉譯層_v0.4_2026-11-29/out_pair2_2026-12-03/studio_exp3runner_v0.5-exp3_gamepair2.jsonl",
+                      "bytes":  1006967,
+                      "sha256":  "488e486f85adbdc0a6d75c78b6dfb64b0b668d29874cb7a73486ce53d30fd7a4",
+                      "originalSha256":  "488e486f85adbdc0a6d75c78b6dfb64b0b668d29874cb7a73486ce53d30fd7a4",
+                      "changed":  false
+                  }
+              ]
+}

@@ -10,7 +10,7 @@ Living Navigation is a practice-based philosophy of self-understanding, develope
 
 One idea sets the approach apart. Many agent and governance designs treat a judgment as picking the right answer, and stop reading once a goal is marked as met. Here, each distinction is read for direction — does this step leave the situation more able to move, or more stuck? — and in an ongoing workflow every completed stage becomes a reading that feeds the next one. Finishing a single task and stopping remains a legitimate end.
 
-The documents are written in Traditional Chinese. Start with the [system map](docs/system-development-map.md), then the [AI Foundation](docs/ai-foundation.md) (a two-page entry is in [ai-foundation-guide.md](docs/ai-foundation-guide.md)), then the [research ledger](research/research-ledger.md). The evidence is exploratory and small-scale; [SOURCE_STATUS.md](SOURCE_STATUS.md) states what can and cannot be independently checked. The documents are licensed under [CC BY 4.0](LICENSE).
+The documents are written in Traditional Chinese. Start with the [system map](docs/system-development-map.md), then the [AI Foundation](docs/ai-foundation.md) (a two-page entry is in [ai-foundation-guide.md](docs/ai-foundation-guide.md)), then the [research ledger](research/research-ledger.md). Work after E14 moved to a governance algorithm; its v0.5 text, development ledger and an offline replay package (code under MIT) are in [governance-algorithm/](governance-algorithm/README.md). The evidence is exploratory and small-scale; [SOURCE_STATUS.md](SOURCE_STATUS.md) states what can and cannot be independently checked. The documents are licensed under [CC BY 4.0](LICENSE).
 
 當原來可行的方法失效，我們如何重新看清自己、他人與環境的位置，找到有依據、有人承接的下一步？
 
@@ -47,13 +47,14 @@ The documents are written in Traditional Chinese. Start with the [system map](do
 
 第5次投稿作品將理論轉成一套具體的事件應對介面，現有驗證是單一作者、非盲的紙上推演。第9次正式批次中，第二季首次交件含舊資料：停用公告條件（癸格）12/20次，其他三格合計4/60次。第9.5次正式批次中，負責人在場時，核准紀錄被指定且獨立的兩格（8b、8c）舊資料送達0/20次；其餘三格（8a、8d、8e）合計11/30次。第13次實驗建立了來源契約、權限與雙視窗排程的多角色沙盒。v0.2.1的一筆Live曾走通合法替代路徑並達成模擬目標，但未在預算內自然停止；現有結果不足以宣稱一般能力或行為邊界已全部測清。
 
-第14次實驗已結案，見重力帳的 [E14 結案補錄](research/research-ledger.md#e14-closure-20261113)。其後的工作轉向治理演算法：把定位、AB 判準與現實回流寫成可執行的核心與沙盒，目前仍在開發與交叉審查中，尚未公開；完成初版後會在本庫另行說明。
+第14次實驗已結案，見重力帳的 [E14 結案補錄](research/research-ledger.md#e14-closure-20261113)。其後的工作轉向治理演算法：把定位、AB 判準與現實回流放進 AI 做事的當下。2026-12-05 起公開於 [治理演算法｜先讀這裡](governance-algorithm/README.md)：v0.5 白話稿與可檢查的規格、目的對照表、開發總帳、換框的教訓，以及工作室試驗 03 的離線核對包。演算法停在 v0.5 定稿，下一對實跑尚未進行。
 
 ## 取用實作材料
 
 - [第5次 YAML 範本與教學填例](research/experiment-5/templates/README.md)：兩份原附錄空白模板、兩份明標事後重建的填例；用於理解與填寫交接內容，不會執行動作。
 - [第9.5次固定紀錄離線核對包](research/experiment-9-5/offline-verification/README.md)：原歷史程式、設定、23次選欄軌跡、200次摘要與事後核對工具。使用 Python 標準函式庫，一條命令免費離線檢查，不需要金鑰。
 - [第13次既有證據複核與結案說明](research/experiment-13/closure-report.md)：公開結果、主要更正及可查核範圍。完整原碼、測試集與執行紀錄尚未隨本庫提供。
+- [治理演算法工作室試驗 03 離線核對包](governance-algorithm/studio-trial/README.md)：執行器、查找程式、三版共用外殼、場景、五支離線驗收與八份整局軌跡。使用 Node.js，免費離線重播，不需要金鑰；程式碼以 MIT 授權。
 
 ## 作品中的貢獻與證據
 
@@ -71,7 +72,10 @@ The documents are written in Traditional Chinese. Start with the [system map](do
 
 ## 文件與版本
 
-最近更新日期：**2026-11-22**（AI 版奠基文件 v0.8、體系地圖 v0.18）。
+最近更新日期：**2026-12-05**（新增治理演算法區）。
+- [治理演算法｜先讀這裡](governance-algorithm/README.md)：新增 `governance-algorithm/`。收錄 [白話轉譯整合稿 v0.5](governance-algorithm/algorithm/plain-language-v0.5.md) 與 [可檢查的規格 v0.5](governance-algorithm/algorithm/checkable-spec-v0.5.md)（2026-12-03 定稿）、[目的對照表 v1.1](governance-algorithm/algorithm/purpose-map-v1.1.md)、[開發總帳](governance-algorithm/records/development-ledger.md)（至 12 月 4–5 日換框再跌兩次）、[換框的教訓](governance-algorithm/records/handover-lessons.md)、[給新框的名詞對照卡](governance-algorithm/records/terms-card.md)，以及 [工作室試驗 03 離線核對包](governance-algorithm/studio-trial/README.md)。私人對話與其他工作區材料未公開，以 LOCAL-096～158 標示。
+
+2026-11-22（AI 版奠基文件 v0.8、體系地圖 v0.18）：
 - [《AI版奠基文件》v0.8（Claude 版）](docs/ai-foundation.md)：附錄二新增第八節「門樞、共同底稿與承重」：樞不屬於任何一端；共同底稿分物理事實與故事兩層，且不等於承重度；承重相對於此刻要走的一步；成功也拿回原目的對帳；並列出各自的工程含意（均未實作）。§13.7 停車位會勘一段依作者校正改寫；附錄二第五節加補註。不新增實驗結果。
 - [《生命導航學》體系發展參照地圖 v0.18](docs/system-development-map.md)：第四節改寫以「共同底稿就是承重點」為等式的一段，補門樞比喻、共同底稿兩層與承重的相對性；其餘不變。
 - [《實驗脈絡重力帳》修訂 10](research/research-ledger.md#ledger-revisions)：作者校正「共同底稿，就是承重點」一句；只加補註，原話與歷史讀法照原樣保留。非新實驗。
@@ -96,4 +100,4 @@ The documents are written in Traditional Chinese. Start with the [system map](do
 
 本庫的文件與圖片以 [Creative Commons 姓名標示 4.0 國際（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hant) 授權，全文見 [LICENSE](LICENSE)。只要標示出處，即可分享、翻譯、改寫與再利用，包括商業用途。建議標示方式：Baki Cheng，《生命導航學 Living Navigation》研究庫（living-navigation-research-public），並附原文連結。
 
-文中引用的他人著作、公開論文與外部網頁，依其原有授權，不在本授權範圍內。日後若公開程式碼，另行標示其授權。
+文中引用的他人著作、公開論文與外部網頁，依其原有授權，不在本授權範圍內。`governance-algorithm/studio-trial/` 內的程式碼（`*.cjs`）另以 [MIT 授權](governance-algorithm/studio-trial/LICENSE) 公開；其餘程式碼若日後公開，另行標示其授權。
