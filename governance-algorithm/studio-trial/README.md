@@ -32,7 +32,7 @@ node check_studio_time_and_leads.cjs
 | 驗收 | 驗什麼 |
 |---|---|
 | `check_exp3_runner.cjs` | 三版外殼照同一份原局重播，接線、起手盤面與假模型情境 |
-| `check_exp3_reverse_links.cjs` | 正反兩向回查：一則話往回找當時在答哪一問，往後追誰收到、在哪裡用上 |
+| `check_exp3_reverse_links.cjs` | 正反兩向回查：一則話往回找當時在答哪一問，往後追哪些判斷收到它、是否申報引用（實際用上與否，要回到當時的判斷或行動找痕跡） |
 | `check_studio_history_search.cjs` | 首對原查找、時間與權限的陰性對照、第一次查空後回執是否送到同一時點 |
 | `check_exp3_decision_sources.cjs` | 查找、展開、取回三種路徑，以及私訊權限反例 |
 | `check_studio_time_and_leads.cjs` | 三份整局的固定回覆重播，站在接收的一方逐筆核對下一份實際輸入 |

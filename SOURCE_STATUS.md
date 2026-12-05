@@ -1405,7 +1405,7 @@ AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實�
 
 <a id="v0-4-archive-20261206"></a>
 
-## 2026-12-06 治理演算法第三批：v0.4 凍結定稿與 README 徵求協助
+## 2026-12-05 治理演算法第三批：v0.4 凍結定稿與 README 徵求協助
 
 新增 `governance-algorithm/algorithm/archive/`：白話轉譯整合稿 v0.4 與可檢查的規格 v0.4（2026-11-29 凍結），由作者本機凍結檔單向編譯，附對照說明。公開原因：兩個接手的 AI 協作框認為 v0.4 較乾淨，作者尚未裁定，請外部讀者對照。原指向 v0.4 的 LOCAL-096、LOCAL-102 改為庫內連結。
 
@@ -1575,7 +1575,7 @@ AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實�
 
 ### LOCAL-096
 
-狀態：2026-12-06 第三批已公開，見[公開版](governance-algorithm/algorithm/archive/plain-language-v0.4.md)。說明：治理演算法工作區：轉譯層歷史版本：《治理演算法_白話轉譯整合稿_v0.4_2026-11-29.md》。引用位置：governance-algorithm/algorithm/plain-language-v0.5.md、governance-algorithm/records/development-ledger.md。
+狀態：2026-12-05 第三批已公開，見[公開版](governance-algorithm/algorithm/archive/plain-language-v0.4.md)。說明：治理演算法工作區：轉譯層歷史版本：《治理演算法_白話轉譯整合稿_v0.4_2026-11-29.md》。引用位置：governance-algorithm/algorithm/plain-language-v0.5.md、governance-algorithm/records/development-ledger.md。
 
 <a id="local-097"></a>
 
@@ -1611,7 +1611,7 @@ AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實�
 
 ### LOCAL-102
 
-狀態：2026-12-06 第三批已公開，見[公開版](governance-algorithm/algorithm/archive/checkable-spec-v0.4.md)。說明：治理演算法工作區：轉譯層歷史版本：《治理演算法_可檢查的規格_v0.4_2026-11-29.md》。引用位置：governance-algorithm/algorithm/checkable-spec-v0.5.md、governance-algorithm/records/development-ledger.md。
+狀態：2026-12-05 第三批已公開，見[公開版](governance-algorithm/algorithm/archive/checkable-spec-v0.4.md)。說明：治理演算法工作區：轉譯層歷史版本：《治理演算法_可檢查的規格_v0.4_2026-11-29.md》。引用位置：governance-algorithm/algorithm/checkable-spec-v0.5.md、governance-algorithm/records/development-ledger.md。
 
 <a id="local-103"></a>
 
