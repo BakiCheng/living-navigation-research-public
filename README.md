@@ -14,7 +14,7 @@ The documents are written in Traditional Chinese. Start with the [system map](do
 
 ### What I'm looking for
 
-I do this work alone, without an engineering or academic background, and I have reached a point that AI collaborators alone cannot carry me past. The governance algorithm is paused at v0.5. Its next live run has not happened yet, and handing the work to a fresh AI collaborator has twice stalled at the same point. I would especially welcome:
+I do this work alone, without an engineering or academic background, and I have reached a point that AI collaborators alone cannot carry me past. The governance algorithm text is frozen at v0.5. Live runs resumed on 8–9 December 2026 (studio trial, v0.5 against a pure-model baseline); those results are being entered in the development ledger and are not yet published here. Handing the work to a fresh AI collaborator has twice stalled at the same point. I would especially welcome:
 
 - **Engineers who build agent harnesses.** Run or read the [offline replay package](governance-algorithm/studio-trial/README.md), and tell me where the design breaks, or whether it holds up as a harness at all.
 - **Readers willing to check a spec.** Compare the [checkable spec v0.5](governance-algorithm/algorithm/checkable-spec-v0.5.md) with the [plain-language text](governance-algorithm/algorithm/plain-language-v0.5.md), and point out gaps, contradictions, or claims the evidence does not support. The frozen [v0.4](governance-algorithm/algorithm/archive/README.md) is also public: two AI collaborators who took over the work judged v0.5 to be over-patched and v0.4 cleaner; I have not ruled on this, and an outside reading would help.
@@ -36,7 +36,7 @@ Feedback in English is welcome; I read and reply with the help of translation to
 
 ## 我在找什麼
 
-這份工作是我一個人做的，我沒有工程或學術背景，現在走到了光靠 AI 協作者過不去的地方。治理演算法停在 v0.5，下一次實跑還沒做；把工作交給新的 AI 協作者，已經兩次卡在同一處。我特別希望遇到：
+這份工作是我一個人做的，我沒有工程或學術背景，現在走到了光靠 AI 協作者過不去的地方。治理演算法的文稿停在 v0.5 定稿；2026-12-08～09 已重新開始真模型實跑（工作室試驗，v0.5 對照純模型），讀數正記入開發總帳，尚未在本庫公開。把工作交給新的 AI 協作者，已經兩次卡在同一處。我特別希望遇到：
 
 - **做 agent 外殼（harness）的工程師**：跑一跑或讀一讀[工作室試驗 03 離線核對包](governance-algorithm/studio-trial/README.md)，告訴我設計在哪裡會壞，或它到底撐不撐得起一個外殼。
 - **願意核對規格的讀者**：對照[可檢查的規格 v0.5](governance-algorithm/algorithm/checkable-spec-v0.5.md)與[白話稿](governance-algorithm/algorithm/plain-language-v0.5.md)，指出漏洞、矛盾，或證據撐不起的說法。凍結的 [v0.4](governance-algorithm/algorithm/archive/README.md) 也已公開：兩個接手的 AI 協作者認為 v0.5 局部補洞太多、v0.4 反而乾淨，我還沒有裁定，很需要外部的讀法。
@@ -94,7 +94,10 @@ Feedback in English is welcome; I read and reply with the help of translation to
 
 ## 文件與版本
 
-最近更新日期：**2026-12-05**（新增治理演算法區）。
+最近更新日期：**2026-12-09**（README 現況修正）。
+- 只更新本頁與[治理演算法｜先讀這裡](governance-algorithm/README.md)的現況句：治理演算法 12 月 8–9 日已重新實跑，這批讀數與開發總帳的續記尚未公開，待下一階段一併同步。其他檔案未改。
+
+2026-12-05（新增治理演算法區）：
 - [治理演算法｜先讀這裡](governance-algorithm/README.md)：新增 `governance-algorithm/`。收錄 [白話轉譯整合稿 v0.5](governance-algorithm/algorithm/plain-language-v0.5.md) 與 [可檢查的規格 v0.5](governance-algorithm/algorithm/checkable-spec-v0.5.md)（2026-12-03 定稿）、[目的對照表 v1.1](governance-algorithm/algorithm/purpose-map-v1.1.md)、[開發總帳](governance-algorithm/records/development-ledger.md)（至 12 月 4–5 日換框再跌兩次）、[換框的教訓](governance-algorithm/records/handover-lessons.md)、[給新框的名詞對照卡](governance-algorithm/records/terms-card.md)，以及 [工作室試驗 03 離線核對包](governance-algorithm/studio-trial/README.md)。私人對話與其他工作區材料未公開，以 LOCAL-096～158 標示。
 - 同日第二批：新增五份[轉折紀錄](governance-algorithm/README.md#這些概念分野是怎麼來的轉折紀錄)（支點、從一個根到根本運動、協作交接、兩次換尺度、從「有沒有在轉」到「有沒有傳下去」），照實記錄當時怎麼站錯、怎麼被拉回、轉過去後改到哪裡；第一批中指向它們的連結改指庫內，作者第一人稱的感知描述與比喻依作者裁定改回原文。新增 LOCAL-159～176。
 
