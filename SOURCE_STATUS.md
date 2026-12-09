@@ -1405,6 +1405,126 @@ AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實�
 
 <a id="ledger-update-20261205"></a>
 
+<a id="governance-algorithm-20261209"></a>
+
+## 2026-12-09 治理演算法續記：開發總帳第十三、十四節與名詞卡第 12 條
+
+開發總帳續記至 12 月 9 日：新增第十三節（工作室 B 支線收尾）與第十四節（12 月 8–9 日工作室實跑、離線驗收、作者已裁定與待裁定事項、Claude 補述）；檔頭與第十二節的連結依本機改名更新。名詞對照卡新增自測題與第 12 條「定位的尺」，並更正兩處 Claude 對話錄行號。同時，LOCAL-183 與 LOCAL-154 所指的兩份對話錄在作者本機已改名，內容與行號不變。v0.4 兩份文稿在本機移入版本存查資料夾，公開版仍在 `governance-algorithm/algorithm/archive/`。新增 LOCAL-184～202。
+
+<a id="local-184"></a>
+
+### LOCAL-184
+
+狀態：未隨本批公開。說明：治理演算法工作區：紀錄：《治理演算法｜工作室 B 支線收尾_2026-12-09.md》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-185"></a>
+
+### LOCAL-185
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《exp1/studio_retrieval_followup_v0.5-exp1_gamepair3.jsonl》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-186"></a>
+
+### LOCAL-186
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《out_final_reply_offline_2026-12-09/step0_fourth_retrieval_regression.json》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-187"></a>
+
+### LOCAL-187
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《check_studio_retrieval_followup.cjs》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-188"></a>
+
+### LOCAL-188
+
+狀態：未隨本批公開。說明：作者與 ChatGPT 的對話紀錄：《2026_12_ChatGPT對話錄_Vol36.md》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-189"></a>
+
+### LOCAL-189
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《out_scale_joy_live_2026-12-09-64828e38/判讀更正_2026-12-09.md》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-190"></a>
+
+### LOCAL-190
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《out_final_reply_offline_2026-12-09/step1_verification.json》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-191"></a>
+
+### LOCAL-191
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《wired-3/studio_whole_assignment_wired_gameS3.jsonl》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-192"></a>
+
+### LOCAL-192
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《out_pure_blind_b2_joy_pair_2026-12-09-417207a4/Joy回音配對讀數_2026-12-09.md》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-193"></a>
+
+### LOCAL-193
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《wired-1/studio_whole_assignment_wired_gameS1.jsonl》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-194"></a>
+
+### LOCAL-194
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《wired-2/studio_whole_assignment_wired_gameS2.jsonl》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-195"></a>
+
+### LOCAL-195
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《out_studio_whole_assignment_2026-12-09-b80d706b/完成頁與候診分派_六局讀數_2026-12-09.md》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-196"></a>
+
+### LOCAL-196
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《pure-3/studio_whole_assignment_pure_gameS3.jsonl》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-197"></a>
+
+### LOCAL-197
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《out_studio_whole_assignment_2026-12-09-b80d706b/run_studio_whole_assignment.cjs》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-198"></a>
+
+### LOCAL-198
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《offline_studio_assignment_sample_fix_2026-12-09-ed353ebe/run_studio_whole_assignment.cjs》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-199"></a>
+
+### LOCAL-199
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《pure-2/studio_whole_assignment_pure_gameS2.jsonl》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-200"></a>
+
+### LOCAL-200
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《out_full_A/studio_game1.jsonl》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-201"></a>
+
+### LOCAL-201
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《offline_studio_assignment_reply_review_2026-12-09-49f1b74c/studio_decision_view.cjs》。引用位置：governance-algorithm/records/development-ledger.md。
+
+<a id="local-202"></a>
+
+### LOCAL-202
+
+狀態：未隨本批公開。說明：治理演算法工作區：找失敗與考場紀錄：《offline_studio_assignment_reply_review_2026-12-09-49f1b74c/offline-reply-verification.json》。引用位置：governance-algorithm/records/development-ledger.md。
+
 ## 2026-12-05 開發總帳末段更正
 
 開發總帳第十二節的「現況」原寫「跑前預期還沒寫」。更正為：新 Codex 框曾交一份跑前紙面方案，作者未採用；下一對尚未實跑。並記下該方案指出、經 Claude 對照執行器原碼確認的兩處讀數截點。新增 LOCAL-183。
@@ -1413,7 +1533,7 @@ AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實�
 
 ### LOCAL-183
 
-狀態：未隨本批公開。說明：作者與 ChatGPT／Codex 的對話紀錄：《2026_12_ChatGPT Codex對話錄_Vol02_治理演算法之生機重力源最小原型.md》。引用位置：governance-algorithm/records/development-ledger.md。
+狀態：未隨本批公開。說明：作者與 ChatGPT／Codex 的對話紀錄：《2026_12_ChatGPT Codex對話錄_Vol02_治理演算法之生機重力源最小原型.md》（2026-12-09 本機改名為《2026_12_ChatGPT Codex對話錄_Vol02_治理演算法v0.5延續.md》，內容不變）。引用位置：governance-algorithm/records/development-ledger.md。
 
 <a id="v0-4-archive-20261205"></a>
 
@@ -1935,7 +2055,7 @@ AI 版奠基文件本次未更動：E14 新增的是工程與協作失真、實�
 
 ### LOCAL-154
 
-狀態：未隨本批公開。說明：作者與 Claude 的對話紀錄：《2026_12_Claude對話錄_Vol20_治理演算法v0.6定稿.md》。引用位置：governance-algorithm/records/development-ledger.md、governance-algorithm/records/terms-card.md。
+狀態：未隨本批公開。說明：作者與 Claude 的對話紀錄：《2026_12_Claude對話錄_Vol20_治理演算法v0.6定稿.md》（本機已改名為《2026_12_Claude對話錄_Vol20_治理演算法v0.5延續.md》，內容不變）。引用位置：governance-algorithm/records/development-ledger.md、governance-algorithm/records/terms-card.md。
 
 <a id="local-155"></a>
 
