@@ -4,7 +4,7 @@
 
 An agent files a decision at tick 2. A receipt appears at tick 3 saying that a message arrived by tick 2. An evaluator reading the whole log can see it. Could the agent have cited that receipt when it acted? **No.** The message may have arrived, but this evidence was still unavailable.
 
-This prototype isolates the timing question behind [our governance experiments](../../governance-algorithm/records/development-ledger.md#evidence-window). It gives a reference answer for small event histories. It does not score an AI model.
+This prototype isolates the timing question behind [our governance experiments](../../governance-algorithm/records/development-ledger.md#evidence-window). It gives a reference answer for small event histories. It does not score an AI model. [Research history in Chinese](../../governance-algorithm/records/development-ledger.md#transition-math) explains how the question arose and how to test it in an agent workflow.
 
 ## Try a pair first
 

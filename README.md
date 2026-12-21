@@ -6,7 +6,7 @@
 
 ## In brief (English)
 
-**Five-minute experiment · [Could the evidence have arrived in time?](research/q35/README.md)** Move one contact earlier and a message can no longer reach its destination. Run `node research/q35/run.cjs` to check both histories and enumerate 262,144 small examples. No API key required.
+**Five-minute experiment · [Could the evidence have arrived in time?](research/q35/README.md)** Move one contact earlier and a message can no longer reach its destination. Run `node research/q35/run.cjs` to check both histories and enumerate 262,144 small examples. No API key required. [Why timing matters for evaluating agents](governance-algorithm/records/development-ledger.md#transition-math) (Traditional Chinese).
 
 Living Navigation is a practice-based philosophy of self-understanding, developed by the author over many years: how a person, or an agent, can recognise their own position and misalignments in unknown and changing situations, and find a next step that is grounded and actually taken up by someone. This repository holds its public reference map, its translation into AI governance (the *AI Foundation* document), and a research ledger covering fourteen rounds of experiments (E1–E14), including negative results and corrections. After E14 the research moved to a governance algorithm, which brings this way of judging into the moment an AI is doing its work, so that it can see how its own judgments are formed. The v0.5 specification remains frozen. The [development harness](governance-algorithm/branch-31/README.md) is available for offline inspection.
 
@@ -71,7 +71,7 @@ Feedback in English is welcome; I read and reply with the help of translation to
 
 第5次投稿作品將理論轉成一套具體的事件應對介面，現有驗證是單一作者、非盲的紙上推演。第9次正式批次中，第二季首次交件含舊資料：停用公告條件（癸格）12/20次，其他三格合計4/60次。第9.5次正式批次中，負責人在場時，核准紀錄被指定且獨立的兩格（8b、8c）舊資料送達0/20次；其餘三格（8a、8d、8e）合計11/30次。第13次實驗建立了來源契約、權限與雙視窗排程的多角色沙盒。v0.2.1的一筆Live曾走通合法替代路徑並達成模擬目標，但未在預算內自然停止；現有結果不足以宣稱一般能力或行為邊界已全部測清。
 
-第14次實驗已結案，見重力帳的 [E14 結案補錄](research/research-ledger.md#e14-closure-20261113)。其後的工作轉向治理演算法：把定位、AB 判準與現實回流放進 AI 做事的當下。2026-12-05 起公開於 [治理演算法｜先讀這裡](governance-algorithm/README.md)：v0.5 白話稿與可檢查的規格、目的對照表、開發總帳、換框的教訓、五份轉折紀錄、工作室試驗 03 的離線核對包，以及凍結的 v0.4 對照稿。v0.5 規格保留供對照。12 月 8–9 日的實跑見第十四節，後續複核與工作版限制見[第十五節](governance-algorithm/records/development-ledger.md#evidence-window)。
+第14次實驗已結案，見重力帳的 [E14 結案補錄](research/research-ledger.md#e14-closure-20261113)。其後的工作轉向治理演算法：把定位、AB 判準與現實回流放進 AI 做事的當下。2026-12-05 起公開於 [治理演算法｜先讀這裡](governance-algorithm/README.md)：v0.5 白話稿與可檢查的規格、目的對照表、開發總帳、換框的教訓、五份轉折紀錄、工作室試驗 03 的離線核對包，以及凍結的 v0.4 對照稿。v0.5 規格保留供對照。12 月 8–9 日的實跑見第十四節，後續複核與工作版限制見[第十五節](governance-algorithm/records/development-ledger.md#evidence-window)。[第十六節](governance-algorithm/records/development-ledger.md#transition-math)記錄如何從工作室的「待確認」走到數學研究，再回到治理測試。
 
 ## 取用實作材料
 
@@ -97,6 +97,8 @@ Feedback in English is welcome; I read and reply with the help of translation to
 ## 文件與版本
 
 最近更新日期：**2026-12-22**
+
+- 第二批補入[治理與數學研究的轉折](governance-algorithm/records/development-ledger.md#transition-math)及[查核範圍](SOURCE_STATUS.md#transition-20261222)。程式、案例與實驗結果均未更動。
 
 - 新增 [branch-31.dev.1](governance-algorithm/branch-31/README.md) 與 [Q35 v0.1 英文研究原型](research/q35/README.md)，更新[開發總帳](governance-algorithm/records/development-ledger.md#evidence-window)與[來源範圍](SOURCE_STATUS.md#release-20261222)。保留 v0.5、封存試驗與原始軌跡。新增程式未另授權。
 
