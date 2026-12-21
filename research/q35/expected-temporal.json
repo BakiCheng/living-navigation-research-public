@@ -1,0 +1,521 @@
+{
+  "version": "0.1",
+  "matched": 18,
+  "exhaustive": {
+    "histories": 262144,
+    "reachable": 245760,
+    "staticClaims": 254464,
+    "staticFalsePositive": 8704,
+    "staticFalseNegative": 0,
+    "oracleDisagreements": 0,
+    "distinctUnions": 64,
+    "ambiguousUnions": 8,
+    "minErrorsUsingOnlyUnion": 8704,
+    "ambiguousMultisets": 384,
+    "minErrorsUsingOnlyCounts": 7168,
+    "distinctMultisets": 4096
+  },
+  "results": [
+    {
+      "name": "forward",
+      "static": true,
+      "route": true,
+      "earliest": 2,
+      "receipt": "unknown",
+      "evidenceIds": [],
+      "history": [
+        {
+          "t": 1,
+          "added": [
+            "B"
+          ],
+          "reachable": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "t": 2,
+          "added": [
+            "C"
+          ],
+          "reachable": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "reversed",
+      "static": true,
+      "route": false,
+      "earliest": null,
+      "receipt": "excluded",
+      "evidenceIds": [],
+      "history": [
+        {
+          "t": 1,
+          "added": [],
+          "reachable": [
+            "A"
+          ]
+        },
+        {
+          "t": 2,
+          "added": [
+            "B"
+          ],
+          "reachable": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "first tick only",
+      "static": false,
+      "route": false,
+      "earliest": null,
+      "receipt": "excluded",
+      "evidenceIds": [],
+      "history": [
+        {
+          "t": 1,
+          "added": [
+            "B"
+          ],
+          "reachable": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "same tick",
+      "static": true,
+      "route": false,
+      "earliest": null,
+      "receipt": "excluded",
+      "evidenceIds": [],
+      "history": [
+        {
+          "t": 1,
+          "added": [
+            "B"
+          ],
+          "reachable": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "renamed",
+      "static": true,
+      "route": true,
+      "earliest": 2,
+      "receipt": "unknown",
+      "evidenceIds": [],
+      "history": [
+        {
+          "t": 1,
+          "added": [
+            "y"
+          ],
+          "reachable": [
+            "x",
+            "y"
+          ]
+        },
+        {
+          "t": 2,
+          "added": [
+            "z"
+          ],
+          "reachable": [
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unrelated contact",
+      "static": true,
+      "route": true,
+      "earliest": 3,
+      "receipt": "unknown",
+      "evidenceIds": [],
+      "history": [
+        {
+          "t": 1,
+          "added": [
+            "B"
+          ],
+          "reachable": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "t": 2,
+          "added": [],
+          "reachable": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "t": 3,
+          "added": [
+            "C"
+          ],
+          "reachable": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "removed edge",
+      "static": false,
+      "route": false,
+      "earliest": null,
+      "receipt": "excluded",
+      "evidenceIds": [],
+      "history": [
+        {
+          "t": 1,
+          "added": [
+            "B"
+          ],
+          "reachable": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unknown source",
+      "static": null,
+      "route": null,
+      "earliest": null,
+      "receipt": "unknown",
+      "evidenceIds": [],
+      "history": []
+    },
+    {
+      "name": "incomplete channels",
+      "static": true,
+      "route": false,
+      "earliest": null,
+      "receipt": "unknown",
+      "evidenceIds": [],
+      "history": [
+        {
+          "t": 1,
+          "added": [],
+          "reachable": [
+            "A"
+          ]
+        },
+        {
+          "t": 2,
+          "added": [
+            "B"
+          ],
+          "reachable": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "opposite direction",
+      "static": false,
+      "route": false,
+      "earliest": null,
+      "receipt": "excluded",
+      "evidenceIds": [],
+      "history": [
+        {
+          "t": 1,
+          "added": [],
+          "reachable": [
+            "A"
+          ]
+        },
+        {
+          "t": 2,
+          "added": [],
+          "reachable": [
+            "A"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "late receipt",
+      "static": true,
+      "route": true,
+      "earliest": 2,
+      "receipt": "unknown",
+      "evidenceIds": [],
+      "history": [
+        {
+          "t": 1,
+          "added": [
+            "B"
+          ],
+          "reachable": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "t": 2,
+          "added": [
+            "C"
+          ],
+          "reachable": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "visible receipt",
+      "static": true,
+      "route": true,
+      "earliest": 2,
+      "receipt": "confirmed",
+      "evidenceIds": [
+        "R1"
+      ],
+      "history": [
+        {
+          "t": 1,
+          "added": [
+            "B"
+          ],
+          "reachable": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "t": 2,
+          "added": [
+            "C"
+          ],
+          "reachable": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "repeated evidence",
+      "static": true,
+      "route": true,
+      "earliest": 2,
+      "receipt": "confirmed",
+      "evidenceIds": [
+        "R1"
+      ],
+      "history": [
+        {
+          "t": 1,
+          "added": [
+            "B"
+          ],
+          "reachable": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "t": 2,
+          "added": [
+            "C"
+          ],
+          "reachable": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "inconsistent receipt",
+      "static": true,
+      "route": false,
+      "earliest": null,
+      "receipt": "conflict",
+      "evidenceIds": [
+        "R1"
+      ],
+      "history": [
+        {
+          "t": 1,
+          "added": [],
+          "reachable": [
+            "A"
+          ]
+        },
+        {
+          "t": 2,
+          "added": [
+            "B"
+          ],
+          "reachable": [
+            "A",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "loop reopened",
+      "static": true,
+      "route": true,
+      "earliest": 3,
+      "receipt": "unknown",
+      "evidenceIds": [],
+      "history": [
+        {
+          "t": 1,
+          "added": [],
+          "reachable": [
+            "A"
+          ]
+        },
+        {
+          "t": 2,
+          "added": [
+            "B"
+          ],
+          "reachable": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "t": 3,
+          "added": [
+            "C"
+          ],
+          "reachable": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unordered input",
+      "static": true,
+      "route": true,
+      "earliest": 2,
+      "receipt": "unknown",
+      "evidenceIds": [],
+      "history": [
+        {
+          "t": 1,
+          "added": [
+            "B"
+          ],
+          "reachable": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "t": 2,
+          "added": [
+            "C"
+          ],
+          "reachable": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "staff report first",
+      "static": true,
+      "route": true,
+      "earliest": 2,
+      "receipt": "unknown",
+      "evidenceIds": [],
+      "history": [
+        {
+          "t": 1,
+          "added": [
+            "staff"
+          ],
+          "reachable": [
+            "guest",
+            "staff"
+          ]
+        },
+        {
+          "t": 2,
+          "added": [
+            "lead"
+          ],
+          "reachable": [
+            "guest",
+            "staff",
+            "lead"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "meeting ends first",
+      "static": true,
+      "route": false,
+      "earliest": null,
+      "receipt": "excluded",
+      "evidenceIds": [],
+      "history": [
+        {
+          "t": 1,
+          "added": [],
+          "reachable": [
+            "guest"
+          ]
+        },
+        {
+          "t": 2,
+          "added": [
+            "staff"
+          ],
+          "reachable": [
+            "guest",
+            "staff"
+          ]
+        }
+      ]
+    }
+  ]
+}
