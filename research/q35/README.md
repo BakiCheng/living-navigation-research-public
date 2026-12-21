@@ -68,6 +68,8 @@ The longer research question is whether one experience changes later judgment. S
 
 ## 中文導讀
 
+[第 28 輪的另一種反例](../../governance-algorithm/records/development-ledger.md#withdrawal-pairs)問的是撤回一份依據時，還知道它原來支持哪件事嗎？這裡的 Q35 則問傳遞的時機還在不在。兩者對記憶摘要的要求不同。本目錄只重現後者。
+
 同一份完整紀錄，交給事後讀者和當時的行動者，兩人能引用的證據可能不同。先看上表，只把中間一次聯絡從第 4 刻移到第 2 刻，收件機會就消失了。再跑收據範例，訊息仍有機會送達，直到第 3 刻才有收據可供確認。這讓我們逐步分清「可能送到」「有證據確認收到」「有權採取行動」與「實際用上」。
 
 原始研究的角色與案例名已英譯，兩份參考輸出同步改名。來源範圍見 [LOCAL-207](../../SOURCE_STATUS.md#local-207) 與 [LOCAL-208](../../SOURCE_STATUS.md#local-208)。[工作版](../../governance-algorithm/branch-31/README.md) 與本測試可各自執行。兩者尚未整合成模型評測。文件依儲存庫授權，新程式未另授權。

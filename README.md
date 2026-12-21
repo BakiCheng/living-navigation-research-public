@@ -98,6 +98,8 @@ Feedback in English is welcome; I read and reply with the help of translation to
 
 最近更新日期：**2026-12-22**
 
+- 第三批回查[一份摘要何時不再夠用](governance-algorithm/records/development-ledger.md#withdrawal-pairs)，並保留[研究者自己漏用舊證據的經過](governance-algorithm/records/development-ledger.md#researcher-recall)。
+
 - 第二批補入[治理與數學研究的轉折](governance-algorithm/records/development-ledger.md#transition-math)及[查核範圍](SOURCE_STATUS.md#transition-20261222)。程式、案例與實驗結果均未更動。
 
 - 新增 [branch-31.dev.1](governance-algorithm/branch-31/README.md) 與 [Q35 v0.1 英文研究原型](research/q35/README.md)，更新[開發總帳](governance-algorithm/records/development-ledger.md#evidence-window)與[來源範圍](SOURCE_STATUS.md#release-20261222)。保留 v0.5、封存試驗與原始軌跡。新增程式未另授權。
