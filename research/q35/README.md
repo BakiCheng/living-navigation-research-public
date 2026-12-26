@@ -66,6 +66,10 @@ Give the model only the prefix visible at decision time. Hold text, participants
 
 The longer research question is whether one experience changes later judgment. Seven candidate observations are understanding, application, spontaneous use, stability under disturbance, transfer, regeneration after a method fails, and continuity into later learning. Each needs its own evidence. Q35 checks one prerequisite for attributing a change to earlier evidence. It supplies no aggregate capability score.
 
+## Where this went next
+
+[Q45](../q45/README.md) reuses the reachability rules here to ask whether a program can build new tests from feedback. [Q51](../q51/README.md) then asks when an old test should be tried first, set aside or reopened. Symbols are listed in the [glossary](../math-terms.md) (Traditional Chinese).
+
 ## 中文導讀
 
 [第 28 輪的另一種反例](../../governance-algorithm/records/development-ledger.md#withdrawal-pairs)問的是撤回一份依據時，還知道它原來支持哪件事嗎？這裡的 Q35 則問傳遞的時機還在不在。兩者對記憶摘要的要求不同。本目錄只重現後者。

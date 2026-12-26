@@ -1,0 +1,25 @@
+{
+  "model": "fixed axis, two turns, unit radius, height 2",
+  "baselinePeriod": 8,
+  "acceleratedInterval": [
+    2,
+    6
+  ],
+  "speedRatio": 3,
+  "sampledTimes": 193,
+  "samplesPerCoilPair": 129,
+  "maxHeightChange": 0,
+  "maxRadiusError": 2.220446049250313e-16,
+  "extraTurnsAt6": 1,
+  "maxDistanceAt4": 2.0000000000000004,
+  "maxDistanceFrom6Through12": 2.094764613337708e-15,
+  "frontIntersectionZAt2And6": [
+    0,
+    -1.5
+  ],
+  "optionalWindowAt4": {
+    "baseline": false,
+    "accelerated": true
+  },
+  "scope": "A geometric example. No learning, memory update or RSI is implemented."
+}

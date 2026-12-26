@@ -4,7 +4,7 @@
 
 目前有兩個入口。要看設計原意，讀 v0.5 定稿。要看能執行的最新工作，讀 [branch-31.dev.1](branch-31/README.md)。原工作室試驗保留當時版本，沒有用新程式改寫舊結果。
 
-讀者若想知道，為何工作版能留下回音，研究卻轉向了數學，請看[總帳第十六節](records/development-ledger.md#transition-math)。可對照[撤回一份證明](records/development-ledger.md#withdrawal-pairs)、改變一個交接時刻，以及[研究者如何漏用已經留下的紀錄](records/development-ledger.md#researcher-recall)。
+讀者若想知道，為何工作版能留下回音，研究卻轉向了數學，請看[總帳第十六節](records/development-ledger.md#transition-math)。可對照[撤回一份證明](records/development-ledger.md#withdrawal-pairs)、改變一個交接時刻，以及[研究者如何漏用已經留下的紀錄](records/development-ledger.md#researcher-recall)。後續的有限模型見 [Q45](../research/q45/README.md) 與 [Q51](../research/q51/README.md)。
 
 ## 先讀哪一份
 

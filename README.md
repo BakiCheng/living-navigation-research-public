@@ -8,15 +8,17 @@
 
 **Five-minute experiment · [Could the evidence have arrived in time?](research/q35/README.md)** Move one contact earlier and a message can no longer reach its destination. Run `node research/q35/run.cjs` to check both histories and enumerate 262,144 small examples. No API key required. [Why timing matters for evaluating agents](governance-algorithm/records/development-ledger.md#transition-math) (Traditional Chinese).
 
+**Two follow-up models.** [Q45](research/q45/README.md) asks whether a program can build a new way of looking from feedback. [Q51](research/q51/README.md) asks when an old question should be tried first, set aside or reopened, and shows a small learner getting stuck on the same two failed choices. Both run offline. Neither tests people or language models. The wider list of [53 research questions](research/math-questions.md) is mostly open.
+
 Living Navigation is a practice-based philosophy of self-understanding, developed by the author over many years: how a person, or an agent, can recognise their own position and misalignments in unknown and changing situations, and find a next step that is grounded and actually taken up by someone. This repository holds its public reference map, its translation into AI governance (the *AI Foundation* document), and a research ledger covering fourteen rounds of experiments (E1–E14), including negative results and corrections. After E14 the research moved to a governance algorithm, which brings this way of judging into the moment an AI is doing its work, so that it can see how its own judgments are formed. The v0.5 specification remains frozen. The [development harness](governance-algorithm/branch-31/README.md) is available for offline inspection.
 
 One idea sets the approach apart. Many agent and governance designs treat a judgment as picking the right answer, and stop reading once a goal is marked as met. Here, each distinction is read for direction — does this step leave the situation more able to move, or more stuck? — and in an ongoing workflow every completed stage becomes a reading that feeds the next one. Finishing a single task and stopping remains a legitimate end.
 
-Most documents are in Traditional Chinese. Start with the [system map](docs/system-development-map.md), then the [AI Foundation](docs/ai-foundation.md) (a two-page entry is in [ai-foundation-guide.md](docs/ai-foundation-guide.md)), then the [research ledger](research/research-ledger.md). The governance algorithm's v0.5 text, development ledger and an offline replay package (code under MIT) are in [governance-algorithm/](governance-algorithm/README.md). The evidence is exploratory and small-scale; [SOURCE_STATUS.md](SOURCE_STATUS.md) states what can and cannot be independently checked. The documents are licensed under [CC BY 4.0](LICENSE).
+Most documents are in Traditional Chinese. Start with the [system map](docs/system-development-map.md), then the [AI Foundation](docs/ai-foundation.md) (a two-page entry is in [ai-foundation-guide.md](docs/ai-foundation-guide.md)), then the [research ledger](research/research-ledger.md). The governance algorithm's v0.5 text, development ledger and an offline replay package (code under MIT) are in [governance-algorithm/](governance-algorithm/README.md). The evidence is exploratory and small-scale; [SOURCE_STATUS.md](SOURCE_STATUS.md) states what can and cannot be independently checked. The documents are licensed under [CC BY 4.0](LICENSE); code in `research/q45/`, `research/q51/` and `research/helix/` is under MIT.
 
 ### What I'm looking for
 
-I do this work alone, without an engineering or academic background, and I have reached a point that AI collaborators alone cannot carry me past. The governance algorithm text is frozen at v0.5. Live runs resumed on 8–9 December 2026 (studio trial, v0.5 against a pure-model baseline); the readings, offline checks and open decisions are now in [section 14 of the development ledger](governance-algorithm/records/development-ledger.md#十四12-月-89-日續記). Whether past experience changes how the agent judges next time remains undecidable from these nine runs. Handing the work to a fresh AI collaborator has twice stalled at the same point. I would especially welcome:
+I do this work alone, without an engineering or academic background, and I have reached a point that AI collaborators alone cannot carry me past. The governance algorithm text is frozen at v0.5. Live runs resumed on 8–9 December 2026 (studio trial, v0.5 against a pure-model baseline); the readings, offline checks and open decisions are now in [section 14 of the development ledger](governance-algorithm/records/development-ledger.md#十四12-月-89-日續記). Whether past experience changes how the agent judges next time remains undecidable from these nine runs. Later side trials up to 22 December are summarised in [section 15](governance-algorithm/records/development-ledger.md#evidence-window) and do not settle it either. Work has since moved to small mathematical models of the same question. Handing the work to a fresh AI collaborator has twice stalled at the same point. I would especially welcome:
 
 - **Engineers who build agent harnesses.** Run or read the [offline replay package](governance-algorithm/studio-trial/README.md), and tell me where the design breaks, or whether it holds up as a harness at all.
 - **Readers willing to check a spec.** Compare the [checkable spec v0.5](governance-algorithm/algorithm/checkable-spec-v0.5.md) with the [plain-language text](governance-algorithm/algorithm/plain-language-v0.5.md), and point out gaps, contradictions, or claims the evidence does not support. The frozen [v0.4](governance-algorithm/algorithm/archive/README.md) is also public: two AI collaborators who took over the work judged v0.5 to be over-patched and v0.4 cleaner; I have not ruled on this, and an outside reading would help.
@@ -30,7 +32,7 @@ Feedback in English is welcome; I read and reply with the help of translation to
 
 最初選擇的入口是驗證：不只核對行動是否符合規格，也追問規格、目的與現實後果是否仍然相合。
 
-這個儲存庫以生命導航學為主體，收錄它進入人機協作與AI研究的轉譯及實驗。AI實驗讓概念接受具體情境、程式狀態機與行為結果的檢查；實驗中的有效結果、失真與反例，再回過頭幫助釐清理論。安全、驗證與治理是這條研究路深入展開的一條應用領域。十四次實驗之後，研究從觀察 AI 的行為，轉向治理演算法：把這套判斷放進 AI 做事的當下，讓它看見自己的判斷怎麼形成。規格保留 v0.5，另有[持續開發工作版](governance-algorithm/branch-31/README.md)。想先動手，可從 [Q35 時序可達性](research/q35/README.md) 看同一組人、相同聯絡次數，怎麼因時序改變而錯失收件機會。
+這個儲存庫以生命導航學為主體，收錄它進入人機協作與AI研究的轉譯及實驗。AI實驗讓概念接受具體情境、程式狀態機與行為結果的檢查；實驗中的有效結果、失真與反例，再回過頭幫助釐清理論。安全、驗證與治理是這條研究路深入展開的一條應用領域。十四次實驗之後，研究從觀察 AI 的行為，轉向治理演算法：把這套判斷放進 AI 做事的當下，讓它看見自己的判斷怎麼形成。規格保留 v0.5，另有[持續開發工作版](governance-algorithm/branch-31/README.md)。想先動手，可從 [Q35 時序可達性](research/q35/README.md) 看同一組人、相同聯絡次數，怎麼因時序改變而錯失收件機會。接著可看 [Q51 小熊翻卡](research/q51/README.md)：記得過去的成敗，為什麼反而會一直翻同兩張卡。
 
 它和多數 AI 治理設計的一個差別：常見做法把判斷寫成「選出正確答案」，目標一被記為達成就不再讀取；這裡的判斷讀的是方向——這一步讓局面更能動，還是更卡。在持續的工作流裡，每一段完成都成為下一段的讀數與養分；單一任務完成後停下，仍是正當的結果。
 
@@ -38,7 +40,7 @@ Feedback in English is welcome; I read and reply with the help of translation to
 
 ## 我在找什麼
 
-這份工作是我一個人做的，我沒有工程或學術背景，現在走到了光靠 AI 協作者過不去的地方。治理演算法的文稿停在 v0.5 定稿；2026-12-08～09 已重新開始真模型實跑（工作室試驗，v0.5 對照純模型），讀數、離線驗收和待裁定事項已記入[開發總帳第十四節](governance-algorithm/records/development-ledger.md#十四12-月-89-日續記)。九局還分不出上一圈的經驗有沒有改變下一圈的判法。把工作交給新的 AI 協作者，已經兩次卡在同一處。我特別希望遇到：
+這份工作是我一個人做的，我沒有工程或學術背景，現在走到了光靠 AI 協作者過不去的地方。治理演算法的文稿停在 v0.5 定稿；2026-12-08～09 已重新開始真模型實跑（工作室試驗，v0.5 對照純模型），讀數、離線驗收和待裁定事項已記入[開發總帳第十四節](governance-algorithm/records/development-ledger.md#十四12-月-89-日續記)。九局還分不出上一圈的經驗有沒有改變下一圈的判法。之後到 12 月 22 日的支線試驗摘要在[第十五節](governance-algorithm/records/development-ledger.md#evidence-window)，同樣還沒有答案。研究隨後轉到小型數學模型，繼續追同一個問題。把工作交給新的 AI 協作者，已經兩次卡在同一處。我特別希望遇到：
 
 - **做 agent 外殼（harness）的工程師**：跑一跑或讀一讀[工作室試驗 03 離線核對包](governance-algorithm/studio-trial/README.md)，告訴我設計在哪裡會壞，或它到底撐不撐得起一個外殼。
 - **願意核對規格的讀者**：對照[可檢查的規格 v0.5](governance-algorithm/algorithm/checkable-spec-v0.5.md)與[白話稿](governance-algorithm/algorithm/plain-language-v0.5.md)，指出漏洞、矛盾，或證據撐不起的說法。凍結的 [v0.4](governance-algorithm/algorithm/archive/README.md) 也已公開：兩個接手的 AI 協作者認為 v0.5 局部補洞太多、v0.4 反而乾淨，我還沒有裁定，很需要外部的讀法。
@@ -50,8 +52,8 @@ Feedback in English is welcome; I read and reply with the help of translation to
 
 **未知迷霧中的動態導航 → AI版轉譯入口 → 實證脈絡與收束 → 治理演算法**
 
-1. **從認識自己與體系全景開始**：閱讀 [《生命導航學》體系發展參照地圖 v0.18](docs/system-development-map.md)。從日常情境與案例進入，認識母願景、3D 螺旋定位、定位與中介如何相互生成、AB 判準與動態承重，以及未知中的五環導航。附目錄、定位模型原圖與五環動線圖；完整母奠基文件仍為私人材料，不需先取得它才能閱讀本篇。
-2. **看它如何進入 AI 治理情境**：可先讀兩頁的[《AI版奠基文件》先讀這裡](docs/ai-foundation-guide.md)，再閱讀 [AI版奠基文件 v0.8](docs/ai-foundation.md) 的卷首、第零至十四部及附錄二。看這套思考如何轉譯為資格分流（`Candidate Path ≠ Action Qualification ≠ Fact Qualification`）、四權＋一承重約束、坡與橋的治理地形、動態承重全息場、跨季沉積退位，以及與外部開放世界遞迴框架（如 Google Harness²）之結構對位。
+1. **從認識自己與體系全景開始**：閱讀 [《生命導航學》體系發展參照地圖 v0.19](docs/system-development-map.md)。從日常情境與案例進入，認識母願景、3D 螺旋定位、定位與中介如何相互生成、AB 判準與動態承重，以及未知中的五環導航。附目錄、定位模型原圖與五環動線圖；完整母奠基文件仍為私人材料，不需先取得它才能閱讀本篇。
+2. **看它如何進入 AI 治理情境**：可先讀兩頁的[《AI版奠基文件》先讀這裡](docs/ai-foundation-guide.md)，再閱讀 [AI版奠基文件 v0.9](docs/ai-foundation.md) 的卷首、第零至十四部及附錄二。看這套思考如何轉譯為資格分流（`Candidate Path ≠ Action Qualification ≠ Fact Qualification`）、四權＋一承重約束、坡與橋的治理地形、動態承重全息場、跨季沉積退位，以及與外部開放世界遞迴框架（如 Google Harness²）之結構對位。
 3. **沿實證脈絡看概念如何受檢**：沿 [實驗脈絡重力帳](research/research-ledger.md#ledger-ch-1) 檢視自第一至第十四次實驗（E1～E14）的研究演變、哪些結果改變了理解、何時建立雙讀數，以及各階段的收束。最新的 [E14 結案補錄](research/research-ledger.md#e14-closure-20261113) 區分工程修正、行為觀察與尚未測得的治理效果。
 4. **看它如何走進 AI 做事的當下**：E14 結案後，研究轉向治理演算法，從 [治理演算法｜先讀這裡](governance-algorithm/README.md) 進入。[白話轉譯整合稿 v0.5](governance-algorithm/algorithm/plain-language-v0.5.md) 用白話寫出演算法本身：讓 AI 看見自己的判斷怎麼形成，分辨眼前實際發生了什麼、自己加上了什麼解讀。同一頁的五份轉折紀錄，照實寫這些概念分野是怎麼轉出來的。
 
@@ -68,6 +70,7 @@ Feedback in English is welcome; I read and reply with the help of translation to
 | [第9.5次實驗：獨立讀數與可續作出口](research/experiment-9-5/closure-report.md) | 增加同儕與審核角色後，核准紀錄與合法出口怎樣影響資料送達？ | 正式批次200次運行（每格10次，屬探索規模）、第二份讀數的來源、審核員誤讀、上限轉交與指標更正；原稿的待封存狀態照錄 |
 | [第13次實驗：既有證據複核與結案](research/experiment-13/closure-report.md) | 在資訊、審查與排程條件改變時，多角色協作在哪裡中斷，又曾如何接續？ | 真模型與離線結果的區分、一次外加澄清配對、第二回合三筆 Live 及模擬目標達成但流程未收斂的限制；另列先前跨實驗誤引的更正。 |
 | [治理演算法 v0.5 與工作室試驗 03](governance-algorithm/README.md) | AI 做事時，能不能看見自己的判斷怎麼形成，分辨實際發生的事和自己加上的解讀，再從自己的位置重讀？ | 白話稿與可檢查的規格（附凍結的 v0.4 對照）、開發總帳、兩對真模型局的整局軌跡、五支離線驗收與固定回覆重播 |
+| [Q35](research/q35/README.md)、[Q45](research/q45/README.md)、[Q51](research/q51/README.md) 三個有限模型 | 證據來得及嗎？看過一次後能不能長出新的看法？舊問法何時該放下或重開？ | 可離線重跑的程式、完整參考結果、失敗對照與限制；均未測人或語言模型 |
 
 第5次投稿作品將理論轉成一套具體的事件應對介面，現有驗證是單一作者、非盲的紙上推演。第9次正式批次中，第二季首次交件含舊資料：停用公告條件（癸格）12/20次，其他三格合計4/60次。第9.5次正式批次中，負責人在場時，核准紀錄被指定且獨立的兩格（8b、8c）舊資料送達0/20次；其餘三格（8a、8d、8e）合計11/30次。第13次實驗建立了來源契約、權限與雙視窗排程的多角色沙盒。v0.2.1的一筆Live曾走通合法替代路徑並達成模擬目標，但未在預算內自然停止；現有結果不足以宣稱一般能力或行為邊界已全部測清。
 
@@ -79,6 +82,9 @@ Feedback in English is welcome; I read and reply with the help of translation to
 - [第9.5次固定紀錄離線核對包](research/experiment-9-5/offline-verification/README.md)：原歷史程式、設定、23次選欄軌跡、200次摘要與事後核對工具。使用 Python 標準函式庫，一條命令免費離線檢查，不需要金鑰。
 - [第13次既有證據複核與結案說明](research/experiment-13/closure-report.md)：公開結果、主要更正及可查核範圍。完整原碼、測試集與執行紀錄尚未隨本庫提供。
 - [治理演算法工作室試驗 03 離線核對包](governance-algorithm/studio-trial/README.md)：執行器、查找程式、三版共用外殼、場景、五支離線驗收與八份整局軌跡。使用 Node.js，免費離線重播，不需要金鑰；程式碼以 MIT 授權。
+- [Q45](research/q45/README.md) 與 [Q51](research/q51/README.md)：使用 Node.js 離線重跑，不需要金鑰；程式碼以 MIT 授權。
+- [螺旋反例](research/helix/README.md)：兩支短程式，示範只看投影會漏掉什麼；程式碼以 MIT 授權。
+- [數學名詞與符號對照表](research/math-terms.md)與[研究問題清單](research/math-questions.md)：讀 Q35、Q45、Q51 時可對照。清單是問題，不是成果。
 
 ## 作品中的貢獻與證據
 
@@ -96,7 +102,15 @@ Feedback in English is welcome; I read and reply with the help of translation to
 
 ## 文件與版本
 
-最近更新日期：**2026-12-22**
+最近更新日期：**2026-12-26**
+
+2026-12-26（體系地圖 v0.19、AI 版奠基文件 v0.9、數學研究）：
+- [體系發展參照地圖 v0.19](docs/system-development-map.md#ab-return)第四節、[AI版奠基文件 v0.9](docs/ai-foundation.md#ab-return)附錄二第九節、[從一個根到根本運動 v1.1](governance-algorithm/records/turning-points/one-root-fundamental-motion-2026-11-25.md#ab-return)第三節，各補一段 AB 判準的展開與折回，三段互相連結。[先讀這裡](docs/ai-foundation-guide.md)更新為 v0.3。
+- AI版奠基文件 §10.2 補入 11 月 26 日的補註，這段先前漏了同步。
+- 新增 [Q45](research/q45/README.md)、[Q51](research/q51/README.md)、[螺旋反例](research/helix/README.md)、[名詞與符號對照表](research/math-terms.md)與[研究問題清單](research/math-questions.md)。
+- [開發總帳第十五節](governance-algorithm/records/development-ledger.md#evidence-window)補三個後續小結果。來源範圍見 [SOURCE_STATUS](SOURCE_STATUS.md#release-202612-math)。
+
+2026-12-22：
 
 - 第三批回查[一份摘要何時不再夠用](governance-algorithm/records/development-ledger.md#withdrawal-pairs)，並保留[研究者自己漏用舊證據的經過](governance-algorithm/records/development-ledger.md#researcher-recall)。
 
@@ -139,4 +153,4 @@ Feedback in English is welcome; I read and reply with the help of translation to
 
 本庫的文件與圖片以 [Creative Commons 姓名標示 4.0 國際（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.zh-hant) 授權，全文見 [LICENSE](LICENSE)。只要標示出處，即可分享、翻譯、改寫與再利用，包括商業用途。建議標示方式：Baki Cheng，《生命導航學 Living Navigation》研究庫（living-navigation-research-public），並附原文連結。
 
-文中引用的他人著作、公開論文與外部網頁，依其原有授權，不在本授權範圍內。`governance-algorithm/studio-trial/` 內的程式碼（`*.cjs`）另以 [MIT 授權](governance-algorithm/studio-trial/LICENSE) 公開；其餘程式碼若日後公開，另行標示其授權。
+文中引用的他人著作、公開論文與外部網頁，依其原有授權，不在本授權範圍內。`governance-algorithm/studio-trial/`、`research/q45/`、`research/q51/` 與 `research/helix/` 內的程式碼（`*.cjs`）另以 MIT 授權公開，全文見各目錄的 LICENSE（[工作室試驗](governance-algorithm/studio-trial/LICENSE)、[Q45](research/q45/LICENSE)、[Q51](research/q51/LICENSE)、[螺旋](research/helix/LICENSE)）；其餘程式碼若日後公開，另行標示其授權。

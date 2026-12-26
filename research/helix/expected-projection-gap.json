@@ -1,0 +1,27 @@
+{
+  "samples": 201,
+  "visible": 102,
+  "hidden": "0.25 < t < 0.75",
+  "maxCircleVsHelixXY": 0,
+  "report": {
+    "steady": {
+      "heightAtHalf": 0.5,
+      "heightAtEnd": 1,
+      "stationaryTime": 0,
+      "maxVisibleXYDifference": 0
+    },
+    "pause": {
+      "heightAtHalf": 0.25,
+      "heightAtEnd": 1,
+      "stationaryTime": 0.25,
+      "maxVisibleXYDifference": 0
+    },
+    "extraTurn": {
+      "heightAtHalf": 1,
+      "heightAtEnd": 2,
+      "stationaryTime": 0,
+      "maxVisibleXYDifference": 1.2008898127460164e-15
+    }
+  },
+  "scope": "Identifiability example only. No learner, stability test, or inferred cognitive state."
+}
