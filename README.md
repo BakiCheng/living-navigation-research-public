@@ -104,6 +104,9 @@ Feedback in English is welcome; I read and reply with the help of translation to
 
 最近更新日期：**2026-12-26**
 
+2026-12-26 第二批（還原作者原詞）：
+- [AI版奠基文件](docs/ai-foundation.md)、[名詞對照卡](governance-algorithm/records/terms-card.md)與[開發總帳](governance-algorithm/records/development-ledger.md)中，先前改成中性說法的「死寂宇宙」「靈視」等處恢復原文。範圍見 [SOURCE_STATUS](SOURCE_STATUS.md#restore-20261226)。
+
 2026-12-26（體系地圖 v0.19、AI 版奠基文件 v0.9、數學研究）：
 - [體系發展參照地圖 v0.19](docs/system-development-map.md#ab-return)第四節、[AI版奠基文件 v0.9](docs/ai-foundation.md#ab-return)附錄二第九節、[從一個根到根本運動 v1.1](governance-algorithm/records/turning-points/one-root-fundamental-motion-2026-11-25.md#ab-return)第三節，各補一段 AB 判準的展開與折回，三段互相連結。[先讀這裡](docs/ai-foundation-guide.md)更新為 v0.3。
 - AI版奠基文件 §10.2 補入 11 月 26 日的補註，這段先前漏了同步。
